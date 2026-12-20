@@ -1,13 +1,13 @@
 {
   "id": "maths-2",
-  "name": "Maths 2",
+  "name": "Differential Equations and Integral Calculus (Maths 2)",
   "year": "first-year",
   "icon": "calculator",
   "lastUpdated": "2026-06-30",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Differential Equations (DE)",
       "resources": [
         {
           "label": "Notes",
@@ -21,11 +21,12 @@
           "url": "https://drive.google.com/file/d/14K9K2iK0OzIEdc8c0V7D6zwKtAdvMMvK/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "formation, exact equations, and linear equations reducible to linear form."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Applications of Differential Equations",
       "resources": [
         {
           "label": "notes",
@@ -39,11 +40,12 @@
           "url": "https://drive.google.com/file/d/14bE_PPtBElVOchelTjXeAninGw7YPUv7/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "orthogonal trajectories, Newton's law of cooling, electrical circuits, and motion."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Finite Differences and Interpolation",
       "resources": [
         {
           "label": "handwritten notes",
@@ -51,11 +53,12 @@
           "url": "https://drive.google.com/file/d/14dpOHjSNiagKAzGY3lLHFvh-SDE32d59/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "difference operators and Newton, Stirling, and Lagrange interpolation formulas."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Numerical Differentiation and Integration",
       "resources": [
         {
           "label": "handwritten notes",
@@ -63,11 +66,12 @@
           "url": "https://drive.google.com/file/d/14hJq1V_kjbAZ5cSY9N1jdf_nMw8rUdcF/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "Euler and Runge-Kutta methods, trapezoidal and Simpson's rules."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Multiple Integrals and their Applications",
       "resources": [
         {
           "label": "handwritten notes",
@@ -81,7 +85,8 @@
           "url": "https://drive.google.com/file/d/1LzUmLmCNiGiuOItW5WIPO8BfamJit7Rj/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "double and triple integration for area, volume, mean/RMS values, and centre of gravity."
     }
   ],
   "bonus": [
@@ -103,5 +108,27 @@
       "url": "https://youtube.com/playlist?list=PLKS7ZMKnbPrRB35X15lNvqpOwWW1NLcmL",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 2,
+  "courseCode": "2300102A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Differential Equations and Integral Calculus picks up where the first semester leaves off and turns towards change and approximation. Differential equations describe systems that evolve over time — circuits, motion, growth, cooling — and you learn to model them and solve them. Finite differences and interpolation then answer a practical question: if you only know values at a few points, how do you estimate the values in between? Numerical differentiation and integration extend that idea when exact calculus is messy or impossible, and multiple integrals close the subject by measuring quantities over areas and volumes. The common thread is approximation with control: knowing not just an answer, but how trustworthy it is. Students often find the formulas heavy, yet each method follows a clear pattern once you see what problem it was built to solve.",
+    "howToStudy": "Always begin a differential-equation problem by identifying its type before touching it; the correct method follows from that classification, and forcing the wrong method wastes the whole question. Keep a small table of standard forms beside you while practising until recognition becomes instant. For interpolation and numerical methods, accuracy lives in the table — build difference tables slowly, align columns, and double-check signs, because one wrong entry silently spoils every later value. With multiple integrals, sketch the region first and decide the order of integration from the picture, not from habit. Across all units, finish problems completely, including units and a sanity check on whether the size of the answer makes sense.",
+    "faqs": [
+      {
+        "question": "Why learn numerical methods when calculators exist?",
+        "answer": "Because real engineering data often arrives as measurements, not neat functions. Numerical methods let you estimate derivatives and integrals from tables, and they are also the basis of much engineering software."
+      },
+      {
+        "question": "I keep mixing up interpolation formulas. Any fix?",
+        "answer": "Attach each formula to its situation: equally spaced data near the start, near the end, or near the middle. Learning the condition alongside the formula stops most mix-ups."
+      },
+      {
+        "question": "Are applications of differential equations just theory?",
+        "answer": "No — they are where the subject connects to circuits and mechanics. If you can translate a word problem into an equation, the solving part is usually the easier half."
+      }
+    ]
+  }
 }

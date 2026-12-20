@@ -1,0 +1,69 @@
+{
+  "id": "data-structures-and-algorithm-design",
+  "name": "Data Structures and Algorithm Design",
+  "year": "third-year",
+  "icon": "code",
+  "lastUpdated": "2026-12-20",
+  "semester": 5,
+  "courseCode": "2301301",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Data Structures & Algorithms is where programming stops being about code that merely works and starts being about code that works well. For AI&DS and CS students at K.K. Wagh, it is one of the most important subjects for placements: coding tests and technical interviews are built on it, and the data handling behind machine learning quietly assumes these foundations. Students rarely struggle with the definitions; they struggle to choose the right structure for a problem and explain why it beats the alternative. That judgement comes from solving problems, not from reading notes the night before. This page collects the subject's notes and resources in one place, so your time goes into practice instead of hunting through chats for files.",
+    "howToStudy": "Treat this as a practice subject, not a reading subject. For every structure, write its core operations from scratch once — insertion, deletion, traversal — without copying notes. Then solve two or three problems that use it, because questions rarely ask for definitions; they give a situation and expect you to pick a structure. Keep a small notebook of patterns: which problems needed a stack, which needed a hash map, which were graph traversals in disguise. For every algorithm, ask its time and space complexity and whether a better option exists. If you can explain that in simple words, you know it. Revise by re-solving old problems, not re-reading theory.",
+    "faqs": [
+      {
+        "question": "Is DSA more about theory or coding?",
+        "answer": "Both, but coding practice makes the theory stick. You should be able to write core operations and trace an algorithm on paper with a small example."
+      },
+      {
+        "question": "Which language should I practise in?",
+        "answer": "Whichever your course uses. Concepts transfer between languages; do not waste weeks switching instead of solving problems."
+      },
+      {
+        "question": "How much does this matter for placements?",
+        "answer": "A lot. DSA is the base of most coding tests and interviews, so effort now directly reduces final-year stress."
+      }
+    ]
+  },
+  "units": [
+    {
+      "unitNumber": 1,
+      "title": "Unit I — Algorithm Analysis and Graph Algorithms",
+      "focus": "asymptotic notations, P/NP classes, graph representation, DFS/BFS traversals, and minimum spanning trees with Prim's and Kruskal's algorithms.",
+      "resources": []
+    },
+    {
+      "unitNumber": 2,
+      "title": "Unit II — Trees",
+      "focus": "binary trees and traversals, binary search trees, threaded and expression trees.",
+      "resources": []
+    },
+    {
+      "unitNumber": 3,
+      "title": "Unit III — Symbol Table, Indexing and Multiway Tree",
+      "focus": "AVL trees, B-trees and B+ trees for indexing, and heaps with heap sort.",
+      "resources": []
+    },
+    {
+      "unitNumber": 4,
+      "title": "Unit IV — Greedy and Dynamic Programming",
+      "focus": "knapsack, job scheduling and activity selection, OBST, and chain matrix multiplication.",
+      "resources": []
+    },
+    {
+      "unitNumber": 5,
+      "title": "Unit V — Backtracking and Branch and Bound",
+      "focus": "8-queens, graph colouring, sum of subsets, and TSP with FIFO/LIFO/LC strategies.",
+      "resources": []
+    }
+  ],
+  "bonus": [
+    {
+      "label": "Advanced Data Structure folder (legacy, contents unverified)",
+      "type": "folder",
+      "url": "https://drive.google.com/drive/folders/1R1N0vh-JhwZiwuhsqMkB2xUqYFuezQpt?usp=sharing",
+      "lastUpdated": "2026-06-30"
+    }
+  ]
+}

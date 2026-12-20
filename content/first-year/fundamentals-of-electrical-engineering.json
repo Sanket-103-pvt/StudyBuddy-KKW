@@ -7,7 +7,7 @@
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Work, Power, Energy, Batteries and Supplies",
       "resources": [
         {
           "label": "Notes",
@@ -15,11 +15,12 @@
           "url": "https://drive.google.com/drive/folders/1Tm3G9_so4_EdvuCzPUkK3889BCJzD7P-",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "resistance and temperature, energy conversion, battery charging, UPS and SMPS."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "DC Circuits",
       "resources": [
         {
           "label": "Notes",
@@ -27,11 +28,12 @@
           "url": "https://drive.google.com/drive/folders/1EcvprkM0xqU0iKXhqcWZgJC8ymHfPFYU",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "Kirchhoff's laws, source transformation, star-delta, superposition, and Thevenin's theorem."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "AC Circuits",
       "resources": [
         {
           "label": "Notes",
@@ -39,11 +41,12 @@
           "url": "https://drive.google.com/file/d/1MpVbv5axKK7zvLQHhQWJqwjgpWqcsEdI/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "phasors, RMS values, power and power factor, series/parallel R-L-C circuits, and resonance."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Three-Phase Circuits and Electrical Installations",
       "resources": [
         {
           "label": "Notes",
@@ -57,11 +60,12 @@
           "url": "https://drive.google.com/file/d/1JsUPIydXJT7LmeCrQ_pc5x9Ti29nb0Qi/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "star/delta voltage-current relations, power calculations, MCB/ELCB, wiring, and earthing."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Electrical Machines",
       "resources": [
         {
           "label": "handwritten",
@@ -75,7 +79,8 @@
           "url": "https://drive.google.com/file/d/1JrRa_Xrc5AsqD8dGiLPyFEbiL4jOur2J/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "transformers with losses, regulation and efficiency, DC generator and motor, and stepper motor."
     }
   ],
   "bonus": [
@@ -91,5 +96,27 @@
       "url": "https://drive.google.com/file/d/1JotJm2fhRlsGT3s0wWZrjBaLOZHz29jH/view?usp=drivesdk",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 1,
+  "courseCode": "2300105A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Fundamentals of Electrical Engineering gives every branch a working understanding of electric circuits and machines. You start with the laws that govern current and voltage, move to alternating current where phase and power factor enter the picture, and then meet transformers and motors — the machines that move electrical energy around and convert it into motion. Even students who will never design a power system need this literacy: software, electronics, and data systems all run on electrical infrastructure, and interviews and higher studies assume the basics. The subject rewards methodical problem-solving; a circuit that looks confusing usually becomes simple once it is redrawn and the right law is applied in the right order.",
+    "howToStudy": "Redraw every circuit before solving it, simplifying parallel and series combinations step by step on paper. Most wrong answers trace back to a misread diagram, not a wrong formula. For AC problems, keep phasor diagrams beside your calculations; seeing angles prevents sign and phase errors that algebra alone hides. Learn each network theorem with one standard example and note the condition where it helps most, so you choose methods deliberately instead of trying everything. Machines are best revised through principle-first summaries: how it works, main parts, where it is used, and one or two key relations. Numerical practice should include checking whether answers are physically sensible — a motor efficiency above one hundred percent is your cue to recheck.",
+    "faqs": [
+      {
+        "question": "I am from a computer branch. Why does this subject matter for me?",
+        "answer": "Because every system you will build runs on power, signals, and hardware. The basics also appear in aptitude tests, interviews, and interdisciplinary projects more often than students expect."
+      },
+      {
+        "question": "What is the fastest way to improve circuit numericals?",
+        "answer": "Slow down the setup and speed up through practice. Redrawing, labelling, and choosing the theorem carefully takes seconds and saves entire questions."
+      },
+      {
+        "question": "How should I revise machines without memorising pages?",
+        "answer": "Use a one-page summary per machine: principle, diagram, parts, applications, key formulas. Revise from that page and expand only where you feel unsure."
+      }
+    ]
+  }
 }

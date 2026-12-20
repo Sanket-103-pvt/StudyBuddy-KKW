@@ -1,34 +1,39 @@
 {
   "id": "operating-systems",
-  "name": "Operating System",
+  "name": "Operating Systems",
   "year": "second-year",
   "icon": "server",
-  "lastUpdated": "2026-06-30",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Introduction to systems programming",
+      "resources": [],
+      "focus": "components of system software, assemblers and their pass structure, linkers, loaders, macro processors, compilers and debuggers."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Process management",
+      "resources": [],
+      "focus": "process states and control blocks, FCFS/SJF/round-robin/priority scheduling, threads and multithreading models."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Process coordination",
+      "resources": [],
+      "focus": "critical sections, semaphores, classic synchronisation problems, and deadlock prevention, avoidance, detection and recovery."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Memory Management",
+      "resources": [],
+      "focus": "partitioning, first/best/worst fit, segmentation, demand paging, and FIFO/optimal/LRU page replacement."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — I/O management and Introduction to Linux",
+      "resources": [],
+      "focus": "disk scheduling (FCFS, SSTF, SCAN, C-SCAN), bash scripting, Linux commands, utilities and file access rights."
     }
   ],
   "bonus": [
@@ -38,5 +43,27 @@
       "url": "https://drive.google.com/drive/folders/1OJysF6FYBH0PiBeIc2SgNemXjpO6W95t?usp=sharing",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 3,
+  "courseCode": "2301202",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Operating Systems explains the software that sits between your programs and the machine: how processes get CPU time, how memory is shared without programs corrupting each other, and how disks and devices are managed. At KKW this course starts with systems programming — assemblers, linkers, loaders and macro processors — before moving to process scheduling, synchronisation, deadlock, memory management and Linux. That mix surprises students who expect only scheduling numericals. The numericals are there, and they are very scoring once the method is clear, but the theory around them matters just as much. For AI&DS students, this is also practical knowledge: training jobs, servers and containers all behave the way this subject describes, and debugging them is easier when you know what a process, a page fault or a deadlock actually is.",
+    "howToStudy": "Treat the numerical topics as drills: scheduling, page replacement and disk scheduling each have a fixed procedure, so practise them with a table and a Gantt-style timeline until the steps are automatic. For theory, learn each concept through the problem it solves — deadlock makes sense once you see four processes each holding what another needs. Draw state diagrams and memory layouts instead of only reading about them. Use the Linux part hands-on: run the commands, write small shell scripts, and check file permissions on your own machine. Concepts you have typed yourself are far easier to recall in the exam than commands you have only seen in notes.",
+    "faqs": [
+      {
+        "question": "Is this subject mostly numericals?",
+        "answer": "No. Scheduling, page replacement and disk scheduling are numerical, but systems programming, synchronisation and Linux are theory and concepts. Prepare both halves."
+      },
+      {
+        "question": "Do I need to install Linux?",
+        "answer": "It helps a lot for Unit V and the lab. A virtual machine or dual boot is enough; even a terminal environment lets you practise commands and scripting."
+      },
+      {
+        "question": "What is the difference between a process and a thread?",
+        "answer": "A process is a running program with its own memory; threads are lighter execution paths inside a process that share that memory. Unit II covers when each is used.\n\n---"
+      }
+    ]
+  }
 }

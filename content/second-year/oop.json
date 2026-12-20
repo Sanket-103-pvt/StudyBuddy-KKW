@@ -1,100 +1,62 @@
 {
   "id": "oop",
-  "name": "Object Oriented Programming",
+  "name": "Object Oriented Programming Lab",
   "year": "second-year",
   "icon": "code",
   "lastUpdated": "2026-07-15",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Classes & Objects",
-      "resources": [
-        {
-          "label": "Unit 1 Classes & Constructors Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "OOP Concepts PYQs",
-          "type": "question-bank",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Inheritance and polymorphism in C++",
+      "resources": [],
+      "focus": "class hierarchies, operator overloading, constructors, and file handling with exception handling."
     },
     {
       "unitNumber": 2,
-      "title": "Inheritance",
-      "resources": [
-        {
-          "label": "Unit 2 Types of Inheritance Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "Inheritance Code Examples",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Generic programming",
+      "resources": [],
+      "focus": "C++ class templates, such as a generic vector class."
     },
     {
       "unitNumber": 3,
-      "title": "Polymorphism",
-      "resources": [
-        {
-          "label": "Unit 3 Function Overloading & Overriding Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "Virtual Functions Reference",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "OOP in Java",
+      "resources": [],
+      "focus": "abstraction, encapsulation, inheritance, method overriding with subclasses."
     },
     {
       "unitNumber": 4,
-      "title": "Exception Handling",
-      "resources": [
-        {
-          "label": "Unit 4 Try-Catch & Custom Exceptions Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "Exception Handling Practice",
-          "type": "question-bank",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Interfaces and packages",
+      "resources": [],
+      "focus": "defining interfaces like Sortable, and organising code with Java packages."
     },
     {
       "unitNumber": 5,
-      "title": "File I/O",
-      "resources": [
-        {
-          "label": "Unit 5 Streams & File Handling Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "File I/O PYQs",
-          "type": "question-bank",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Exception handling and multithreading",
+      "resources": [],
+      "focus": "validating input with exceptions, and creating threads in Java."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 4,
+  "courseCode": "2311214",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Object Oriented Programming teaches you to organise software the way the real world is organised: as objects that hold data and know how to act on it. In the 2023 pattern at KKW you meet it as a lab subject in SY Semester IV, working in both C++ and Java: classes, encapsulation, inheritance and polymorphism — the ideas behind almost every large codebase you will read, from apps to backend services. For AI&DS students, clean OOP separates a notebook experiment from a project you can maintain and show in placements. The common struggle is not syntax, it is design: students memorise definitions yet write tangled classes that are hard to change. That judgement improves only by building and refactoring small programs.",
+    "howToStudy": "Write code for every concept the same day you learn it. Reading about inheritance is not the same as deciding, in your own program, what belongs in a parent class and what belongs in a child. Build one small project that grows through the semester — a library system, a student record manager, a simple banking app — adding features with each new concept. When the design feels messy, that discomfort is the lesson: split a class that does too many things, or hide a field you left public. Also practise reading other people's code, because internships test whether you can understand an existing codebase. Short daily coding sessions beat occasional long ones.",
+    "faqs": [
+      {
+        "question": "Is OOP just about learning a new language's syntax?",
+        "answer": "No. Syntax is the surface; the subject is designing software that stays understandable as it grows. The same ideas appear in Java, C++, Python and C#."
+      },
+      {
+        "question": "When should I use inheritance instead of a new class?",
+        "answer": "When the new class genuinely is a specialised version of the existing one and reuses most of its behaviour. If you only need a small piece of code, a separate class is usually cleaner."
+      },
+      {
+        "question": "How does OOP help in placements and projects?",
+        "answer": "Interviewers ask OOP concepts in almost every technical round, and real projects are judged on structure. Clean classes make your GitHub projects look professional."
+      }
+    ]
+  }
 }

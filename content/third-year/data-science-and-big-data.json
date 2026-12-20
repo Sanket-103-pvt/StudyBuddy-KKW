@@ -3,33 +3,60 @@
   "name": "Data Science and Big Data",
   "year": "third-year",
   "icon": "database",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Feature Engineering",
+      "resources": [],
+      "focus": "normalisation, scaling, missing values, dimensionality reduction with PCA, and feature selection techniques."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Regression",
+      "resources": [],
+      "focus": "bias, variance, underfitting and overfitting; linear, logistic, Lasso and Ridge regression with MAE, RMSE and R² metrics."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Classification",
+      "resources": [],
+      "focus": "kNN, SVM, decision trees, ensemble methods like bagging and boosting, and metrics such as precision, recall and F-score."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Un Supervised Learning",
+      "resources": [],
+      "focus": "cluster analysis with K-Means and K-Medoids, hierarchical clustering, and measuring clustering quality."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Big Data and Analytics",
+      "resources": [],
+      "focus": "big data characteristics and sources, and the six phases of the data analytics life cycle."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 5,
+  "courseCode": "2311303",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Data Science and Big Data is where the branch's data subjects come together into one workflow: preparing raw data, engineering features, fitting regression and classification models, clustering unlabelled data, and finally understanding what \"big data\" actually means in practice. The course is deliberately practical in outlook — preprocessing, evaluation metrics and model comparison get as much attention as the algorithms themselves, because in real projects the modelling choice is rarely the hard part; messy data and honest evaluation are. Students often struggle not with any single algorithm but with knowing which one fits a problem and how to prove it worked. The analytics life cycle in the last unit ties everything into the sequence industry teams actually follow, from discovery to operationalising a model.",
+    "howToStudy": "Study every algorithm in a fixed four-part frame: what problem it solves, how it works in one diagram, what can go wrong, and how you evaluate it. That frame makes comparison answers write themselves. Give feature engineering real respect — practise scaling, encoding and PCA on a small dataset in Python instead of only reading definitions, because the lab and viva both probe it. Metrics deserve numerical practice: compute a confusion matrix, precision and recall by hand until they are reflexes. For clustering, sketch points on paper and run K-Means iterations manually once; after that the algorithm never feels abstract again. Finally, learn the analytics life cycle as a story you can narrate phase by phase, since it frames many long answers.",
+    "faqs": [
+      {
+        "question": "How is this different from a pure machine learning subject?",
+        "answer": "It covers the full pipeline — preprocessing and feature engineering first, models second, big data context last — rather than algorithms alone."
+      },
+      {
+        "question": "Do I need to code for this subject?",
+        "answer": "The theory paper tests concepts and comparisons, but the companion lab expects Python work on real datasets, and coding the algorithms once makes the theory far easier to retain."
+      },
+      {
+        "question": "What do students usually underestimate?",
+        "answer": "Evaluation. Choosing between models using the right metric, and explaining overfitting, is where average and good answers separate."
+      }
+    ]
+  }
 }

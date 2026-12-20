@@ -7,7 +7,7 @@
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Cells, Batteries and Electroanalytical Techniques",
       "resources": [
         {
           "label": "Notes",
@@ -15,11 +15,12 @@
           "url": "https://drive.google.com/file/d/1SH3wW_8-CutvViU2S7wZPwUlJQGwMWyH/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "dry cells to lithium-ion and fuel cells, plus conductometry, pH-metry, and UV-visible spectroscopy."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Fuels",
       "resources": [
         {
           "label": "Notes",
@@ -27,11 +28,12 @@
           "url": "https://drive.google.com/file/d/1Sa_PhJMyM-0GwewPZgBEDtEksmh8jTBp/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "calorific value, coal and petroleum analysis, alternative fuels, and octane/cetane numbers."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Introduction to Engineering Materials",
       "resources": [
         {
           "label": "Notes",
@@ -39,11 +41,12 @@
           "url": "https://drive.google.com/file/d/1SQVOhEL_BNUYzM272eN3Q1rAKyUQ6Wrw/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "solids and crystal systems, alloys, speciality polymers, and nanomaterials."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Analytical Aspects of Fluids",
       "resources": [
         {
           "label": "Notes",
@@ -51,11 +54,12 @@
           "url": "https://drive.google.com/file/d/1SKkKHWbetN0JtNkWXedJr-8BAeAuNLnv/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "hardness of water and its treatment, oil properties like flash point, and gas sensors."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Corrosion Science",
       "resources": [
         {
           "label": "Notes",
@@ -63,8 +67,31 @@
           "url": "https://drive.google.com/file/d/1SJHnzIR_Uyl_dK2bv9nvQtltFhp-dz8c/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "dry and wet corrosion mechanisms and control methods like galvanizing, tinning, and cathodic protection."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 1,
+  "courseCode": "2300104A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Applied Chemistry explains the materials engineers actually work with: the water used in boilers and cooling systems, the fuels that release energy, the metals that corrode, and the polymers that appear in everything from insulation to packaging. It is less about memorising reactions for their own sake and more about asking what a substance does in a real system and how to control it. Hard water scaling a boiler, rust eating a bridge, or a battery losing charge are all chemistry problems with engineering consequences. Students sometimes underestimate this subject because it feels familiar from school, then get caught by the depth of topics like electrochemistry and instrumental analysis. The resources here are organised so you can connect each concept to its application while revising.",
+    "howToStudy": "Learn every topic in three linked parts: what happens, why it happens, and where it is used. Examiners reward that chain, and it also makes revision faster because applications help you recall mechanisms. Numerical problems, such as hardness or calorific-value calculations, need unit discipline — write units at every step and convert before substituting. For corrosion and batteries, draw the cell or surface diagram from memory; a correct labelled diagram often carries the explanation with it. Make comparison tables for similar items, like types of polymers or softening methods, since differences are favourite short-question material. Finally, revise definitions in your own words once, then match them against the notes so your wording stays precise.",
+    "faqs": [
+      {
+        "question": "Is this subject mostly memorisation?",
+        "answer": "Partly, but the memorised parts stick better when tied to applications. If you know why boiler water is softened, the methods and their order are much easier to remember."
+      },
+      {
+        "question": "How do I handle the numericals?",
+        "answer": "Practise a few of each type with full steps and units. The formulas are short; marks are usually lost on conversions and arithmetic, not on chemistry."
+      },
+      {
+        "question": "What is the best way to revise diagrams?",
+        "answer": "Redraw them without looking, label every part, and add one line on what each part does. If you can teach the diagram aloud, you know it."
+      }
+    ]
+  }
 }

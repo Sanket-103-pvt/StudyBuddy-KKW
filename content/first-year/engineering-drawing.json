@@ -7,7 +7,7 @@
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Projections of a Point and Line",
       "resources": [
         {
           "label": "Notes",
@@ -15,11 +15,12 @@
           "url": "https://drive.google.com/file/d/11dGG6HlorS8frsHlyt5k1H5plkx3DRwq/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "how points and lines in the first quadrant appear in front and top views."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Projections of Plane",
       "resources": [
         {
           "label": "Notes",
@@ -27,11 +28,12 @@
           "url": "https://drive.google.com/file/d/11dycT8H_qNSG12i9HUh4mzALcHBi7I8g/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "types of planes and projections of planes inclined to both reference planes."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Orthographic Projections",
       "resources": [
         {
           "label": "Notes",
@@ -39,11 +41,12 @@
           "url": "https://drive.google.com/file/d/11h3Mya7ZnMjg1HNvwa79DmJUBZGFi8KV/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "first and third angle methods, sectional views of simple objects and machine parts."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Isometric Projections",
       "resources": [
         {
           "label": "Notes",
@@ -51,11 +54,12 @@
           "url": "https://drive.google.com/file/d/11ecfHV9Gfly8F1S_VEKZGrUiFtaJjn8P/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "isometric scale and building a pictorial view from given orthographic views."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Development of Lateral Surfaces of Solids and Introduction to Computer Aided Drafting",
       "resources": [
         {
           "label": "Notes",
@@ -63,8 +67,31 @@
           "url": "https://drive.google.com/drive/folders/1LGPLuSoCBE9deUqBdUzGF-I6XhbVXYMT",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "unfolding surfaces of cone, cylinder, prism, and pyramid, plus basic CAD commands for 2D and 3D objects."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 2,
+  "courseCode": "2300110A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Engineering Drawing teaches the language engineers use to describe objects precisely enough that someone else can build them. A drawing must show shape, size, and position without ambiguity, using projections, sections, and dimensioning rules that are standard across the profession. For many first-year students this is the first subject where neatness, patience, and spatial imagination matter as much as knowledge. Visualising a three-dimensional object from flat views — and the reverse — is a skill that improves noticeably with practice, and it quietly supports later subjects like design, manufacturing, and CAD. The resources here help you practise view by view, so the drawing sheet becomes a place where you communicate clearly rather than guess.",
+    "howToStudy": "Practise on paper, regularly, in short sessions — drawing is a motor skill as much as a thinking skill, and it fades without use. Before drawing any object, spend a minute imagining it from the front, top, and side; students who visualise first make far fewer projection errors. Keep construction lines light, final lines dark, and dimensions outside the object where possible, following the conventions your teacher emphasises. When a view confuses you, build the shape mentally from simple blocks — most solids are combinations of prisms, cylinders, and pyramids. Compare your finished sheet against the solution view by view and note exactly where lines differ; that error log is the fastest teacher in this subject.",
+    "faqs": [
+      {
+        "question": "I am bad at drawing. Will I fail this subject?",
+        "answer": "Freehand art skill is not the requirement — following projection rules carefully is. Students who practise methodically usually improve a lot within one semester."
+      },
+      {
+        "question": "How can I improve visualisation?",
+        "answer": "Take everyday objects — a mug, a box, a bottle — and sketch their front, top, and side views. Connecting real objects to flat views builds the mental rotation skill quickly."
+      },
+      {
+        "question": "What loses marks most often?",
+        "answer": "Missing hidden lines, wrong dimension placement, and views that do not align with each other. A final two-minute check of alignment and dimensions catches most of these."
+      }
+    ]
+  }
 }

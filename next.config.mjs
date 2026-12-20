@@ -20,6 +20,14 @@ const nextConfig = staticExport
         return [
           // Quiz feature was removed in 2.0. Keep old indexed URLs alive by sending them to the subject page.
           { source: "/:year/:subject/quiz", destination: "/:year/:subject", permanent: true },
+          // 2023-pattern structure fix: moved/renamed subjects (mirror public/_redirects).
+          { source: "/second-year/dsa", destination: "/third-year/data-structures-and-algorithm-design", permanent: true },
+          { source: "/third-year/data-structures-and-algorithm", destination: "/third-year/data-structures-and-algorithm-design", permanent: true },
+          { source: "/second-year/advanced-data-structure", destination: "/third-year/data-structures-and-algorithm-design", permanent: true },
+          { source: "/second-year/data-structure", destination: "/second-year/data-structures", permanent: true },
+          { source: "/second-year/discrete-math", destination: "/second-year/discrete-structures", permanent: true },
+          { source: "/second-year/em3", destination: "/second-year/probability-and-statistics", permanent: true },
+          { source: "/second-year/maths-3", destination: "/second-year/probability-and-statistics", permanent: true },
         ];
       },
     };

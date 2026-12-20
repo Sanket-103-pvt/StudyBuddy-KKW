@@ -104,6 +104,9 @@
                 }
               }
             }
+          },
+          "focus": {
+            "type": "string"
           }
         }
       }
@@ -144,6 +147,66 @@
             "type": "string",
             "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
             "description": "ISO format date string (YYYY-MM-DD)."
+          }
+        }
+      }
+    },
+    "semester": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 8
+    },
+    "courseCode": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pattern": {
+      "type": "string"
+    },
+    "indexable": {
+      "type": "boolean"
+    },
+    "guide": {
+      "type": "object",
+      "required": [
+        "overview",
+        "howToStudy",
+        "faqs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "overview": {
+          "type": "string",
+          "minLength": 1
+        },
+        "howToStudy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "faqs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "question",
+              "answer"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
           }
         }
       }

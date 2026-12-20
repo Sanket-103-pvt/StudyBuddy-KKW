@@ -3,33 +3,60 @@
   "name": "Business Intelligence and Analytics",
   "year": "third-year",
   "icon": "bar-chart-2",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — An Overview of Business Intelligence, Analytics, and Decision Support",
+      "resources": [],
+      "focus": "bI framework, types of analytics, decision support systems, and information systems for decision making."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Data Warehousing",
+      "resources": [],
+      "focus": "warehouse concepts versus OLTP, architectures, OLAP types, ETL and data integration, development life cycle and administration."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Modeling in Business Intelligence",
+      "resources": [],
+      "focus": "why models are needed, model representation and building, assessment, and discovering patterns in business data."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Business Reporting, Visual Analytics, and Business Performance Management",
+      "resources": [],
+      "focus": "report types, visualisation, dashboards, KPIs, balanced scorecards and Six Sigma."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Tools and Applications",
+      "resources": [],
+      "focus": "power BI, Tableau and Excel compared, their architectures and workflows, and BI applications across business functions."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 6,
+  "courseCode": "2311311",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Business Intelligence and Analytics is about turning stored data into decisions. Where Data Science and Big Data taught modelling, this subject asks the organisational questions around it: how data is warehoused, how ETL pipelines feed it, how business problems are modelled, and how results are reported through dashboards, KPIs and balanced scorecards that managers actually read. It also gets hands-on with the tools of the trade — Power BI, Tableau and Excel — comparing what each is good for. Students sometimes dismiss it as a \"management subject\", but data warehousing architecture, OLAP and ETL design are proper engineering topics, and BI developer is a real job role that this subject directly prepares you for. The thread running through every unit is decision support: data only matters if someone can act on it.",
+    "howToStudy": "Anchor every concept to a business example: a retail chain asking which products sell where makes warehousing, OLAP and dashboards concrete instantly. Draw the architectures — single, two and three-tier warehousing, the ETL flow, Power BI and Tableau workflows — because diagram questions are common and generous. Keep comparison tables as you go: OLTP versus warehouse, ROLAP versus MOLAP versus HOLAP, Power BI versus Tableau versus Excel, descriptive versus predictive analytics. Unit III on modelling is the most abstract; study it by building one tiny model on paper, stating assumptions and how you would validate it. Actually open Power BI or Tableau at least a few times and build one dashboard from sample data — tool questions and viva answers become easy once your hands know the workflow.",
+    "faqs": [
+      {
+        "question": "Is this subject technical or managerial?",
+        "answer": "Both, deliberately. Warehousing, ETL and OLAP are technical; reporting, KPIs and scorecards are about decisions. Answers that connect the two score best."
+      },
+      {
+        "question": "Do I need to learn Power BI or Tableau deeply?",
+        "answer": "You need working familiarity — architecture, workflow, and building a basic dashboard — plus a clear comparison of the tools. Deep expertise is not expected."
+      },
+      {
+        "question": "How does it connect to Data Science and Big Data?",
+        "answer": "That subject builds models; this one covers storing data for analysis and presenting results so an organisation can act on them."
+      }
+    ]
+  }
 }

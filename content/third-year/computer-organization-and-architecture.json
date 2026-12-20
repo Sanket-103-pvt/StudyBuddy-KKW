@@ -3,33 +3,60 @@
   "name": "Computer Organization and Architecture",
   "year": "third-year",
   "icon": "server",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Introduction",
+      "resources": [],
+      "focus": "structure and function of a computer, its components, and bus interconnection."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Instruction Set",
+      "resources": [],
+      "focus": "machine instruction characteristics, operand types, addressing modes, operation types, and an introduction to assembly language."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Memory and Input/output",
+      "resources": [],
+      "focus": "memory hierarchy, cache principles and mapping, replacement algorithms, programmed and interrupt-driven I/O, and DMA."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Processor Organization",
+      "resources": [],
+      "focus": "register organisation, the instruction cycle, instruction pipelining, and superscalar design."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Control Unit",
+      "resources": [],
+      "focus": "micro-operations, hardwired implementation, and microprogrammed control with microinstruction sequencing."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 5,
+  "courseCode": "2301309",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Computer Organization and Architecture answers a question every programmer eventually asks: what actually happens inside the machine when my code runs? The course walks from the building blocks of a computer and how they interconnect, through instruction sets and addressing modes, into memory hierarchy and cache, input/output mechanisms, processor organisation and pipelining, and finally the control unit that coordinates it all. It builds directly on Digital Electronics from second year, but at system level rather than gate level. For AI&DS students this is not a detour: model training speed, cache behaviour and memory bandwidth are architecture questions, and understanding them explains why the same code runs fast on one machine and crawls on another. Diagrams carry this subject — almost every concept has a block diagram that tells the whole story.",
+    "howToStudy": "Draw every diagram until you can reproduce it from memory: the computer block diagram, cache mapping schemes, the instruction cycle, a pipeline timing chart. Examiners reward labelled diagrams heavily in this subject. Addressing modes need worked examples — take one instruction and compute the effective address under each mode. Cache numericals follow a fixed pattern, so drill direct and associative mapping problems with address bit-splitting until they are routine. Pipelining questions are timing calculations; always draw the space-time diagram instead of computing in your head. For the control unit, keep a running comparison table of hardwired versus microprogrammed control as you study, since that contrast is a favourite long question. Connect each topic back to DELD concepts when you can — registers, multiplexers and control signals will feel familiar.",
+    "faqs": [
+      {
+        "question": "Is this subject mostly theory or numericals?",
+        "answer": "Both. Concepts and diagrams dominate, but cache mapping, addressing modes and pipeline timing bring regular, very scoring numericals."
+      },
+      {
+        "question": "Why does an AI&DS student need architecture?",
+        "answer": "Because performance of data and ML workloads depends on cache, memory hierarchy and processor design. It also completes your picture of how software meets hardware."
+      },
+      {
+        "question": "What is the single best revision habit here?",
+        "answer": "Redrawing diagrams from memory and labelling every block. If you can draw it and explain each arrow, you know the topic."
+      }
+    ]
+  }
 }

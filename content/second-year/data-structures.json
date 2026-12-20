@@ -1,0 +1,69 @@
+{
+  "id": "data-structures",
+  "name": "Data Structures",
+  "year": "second-year",
+  "icon": "layers",
+  "lastUpdated": "2026-12-20",
+  "semester": 3,
+  "courseCode": "2311203",
+  "pattern": "2023",
+  "indexable": true,
+  "units": [
+    {
+      "unitNumber": 1,
+      "title": "Unit I — Introduction to Data Structures and Algorithms",
+      "resources": [],
+      "focus": "ADTs, complexity and Big-O, arrays as an ADT, and internal sorting methods such as quick, merge, shell and radix sort."
+    },
+    {
+      "unitNumber": 2,
+      "title": "Unit II — Multidimensional Arrays and Memory Representation",
+      "resources": [],
+      "focus": "row/column-major layout, polynomial representation, sparse matrices and their transpose, string operations using arrays."
+    },
+    {
+      "unitNumber": 3,
+      "title": "Unit III — Linked Lists",
+      "resources": [],
+      "focus": "singly, circular and doubly linked lists, header nodes, and insert/delete/traverse/reverse operations."
+    },
+    {
+      "unitNumber": 4,
+      "title": "Unit IV — Stack & Queue",
+      "resources": [],
+      "focus": "stack and queue ADTs, expression conversion and evaluation, recursion, circular queues and deques."
+    },
+    {
+      "unitNumber": 5,
+      "title": "Unit V — Hashing",
+      "resources": [],
+      "focus": "hash functions, collisions, open and closed hashing, chaining, load factor and rehashing."
+    }
+  ],
+  "bonus": [
+    {
+      "label": "All Units Folder",
+      "type": "folder",
+      "url": "https://drive.google.com/drive/folders/1niNa-Eec6vGQH4KbauiP4G8TKn1K8AKN?usp=sharing",
+      "lastUpdated": "2026-06-30"
+    }
+  ],
+  "guide": {
+    "overview": "Data Structures is the subject where you stop storing data in whatever variable is nearby and start choosing how data should be organised. Arrays, linked lists, stacks, queues and hash tables each make some operations fast and others slow, and this course is about feeling that trade-off instead of memorising definitions. For AI&DS students it is the foundation under everything that follows: databases index with these ideas, machine learning pipelines move data through queues and hash maps, and next year's algorithm design assumes you can already build these structures. Students usually cope with the theory and stumble on implementation — pointer updates in a linked list, or the exact moment a stack should pop. That gap closes only by writing the operations yourself, on paper first and then in code.",
+    "howToStudy": "Implement every structure once from scratch, without looking at notes, and trace it on a small example before you run it. For linked lists, draw the nodes and arrows for each pointer change; most bugs are one missed link, and the diagram exposes it. Keep a comparison table as you go: what insertion, deletion and search cost in an array versus a linked list versus a hash table, and why. Sorting should be practised by hand on five or six numbers until the passes feel mechanical. When you revise, re-derive the operations rather than re-reading code — if you can write insert and delete for a doubly linked list from memory, the theory questions take care of themselves.",
+    "faqs": [
+      {
+        "question": "How is this different from Data Structures and Algorithm Design in third year?",
+        "answer": "This subject builds the structures themselves — arrays, lists, stacks, queues, hashing. The third-year subject uses them to design and analyse algorithms such as graph algorithms and dynamic programming."
+      },
+      {
+        "question": "Which language should I practise in?",
+        "answer": "Whichever your lab uses. The concepts transfer; switching languages mid-semester usually wastes more time than it saves."
+      },
+      {
+        "question": "What do students lose marks on most?",
+        "answer": "Tracing questions and complexity. Practise dry-running operations step by step and always state the time cost of what you wrote.\n\n---"
+      }
+    ]
+  }
+}

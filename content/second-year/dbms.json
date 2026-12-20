@@ -1,34 +1,39 @@
 {
   "id": "dbms",
-  "name": "Database Management System [DBMS]",
+  "name": "Database Management System",
   "year": "second-year",
   "icon": "database",
-  "lastUpdated": "2026-06-30",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Relational Model and SQL",
+      "resources": [],
+      "focus": "DBMS versus file systems, data abstraction, integrity constraints, relational algebra, and DDL/DML/DCL/TCL with select queries."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Advanced SQL and PLSQL",
+      "resources": [],
+      "focus": "joins, nested subqueries, views, indexes, sequences, and PL/SQL procedures, functions, cursors, triggers and packages."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Database Design: Entity-Relationship Model and Relational Database Design",
+      "resources": [],
+      "focus": "ER and extended ER modelling, converting diagrams to tables, functional dependencies and normalisation up to 3NF."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — NO SQL Database",
+      "resources": [],
+      "focus": "database architectures, RDBMS versus NoSQL, CAP theorem, types of NoSQL stores, and MongoDB CRUD, aggregation, indexing and sharding."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Transaction Management",
+      "resources": [],
+      "focus": "transaction states and properties, serializability, deadlock handling, two-phase locking, timestamp protocols and recovery."
     }
   ],
   "bonus": [
@@ -38,5 +43,27 @@
       "url": "https://drive.google.com/drive/folders/1LV-i5s2cdjFF2PCBRTQYO9M-1NoeS_Px?usp=sharing",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 4,
+  "courseCode": "2311212",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Database Management System is where data stops living in scattered files and starts living in a system designed to query, protect and share it. You will learn the relational model and SQL, then advanced SQL and PL/SQL, how to design a database with ER diagrams and normalisation, how NoSQL systems like MongoDB differ, and how transactions keep concurrent users from corrupting each other's work. For AI&DS students this is core infrastructure: every dataset, dashboard and model pipeline eventually reads from a database, and writing a correct join or a sensible schema is a daily skill. Students often find SQL easy at first and then get caught by design questions — why a table should be split, what a functional dependency means, or why a transaction schedule is unsafe. Those ideas need examples, not definitions.",
+    "howToStudy": "Write queries, do not just read them. Keep a small practice database and test every SQL feature on it — joins, group-by, subqueries and views behave differently than they look on paper. For design, take a real example such as a library or hostel system, draw its ER diagram, convert it to tables, and normalise step by step while naming the anomaly each step removes. Transaction schedules should be practised like numericals: given two interleaved transactions, decide whether the schedule is serializable and justify it. MongoDB commands are best learned by running them; ten minutes of CRUD practice teaches more than an hour of slides.",
+    "faqs": [
+      {
+        "question": "SQL or MongoDB — which matters more here?",
+        "answer": "Both are in the syllabus. SQL and design carry the first three units; MongoDB and NoSQL concepts come in Unit IV. Do not skip either."
+      },
+      {
+        "question": "Why normalise if joins make queries longer?",
+        "answer": "Normalisation removes redundancy and update anomalies. You trade slightly longer queries for data that stays consistent when it changes."
+      },
+      {
+        "question": "Is PL/SQL programming heavy?",
+        "answer": "It is procedural SQL — procedures, functions, cursors and triggers. If you can write basic logic, the syntax is the only new part.\n\n---"
+      }
+    ]
+  }
 }

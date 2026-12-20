@@ -1,0 +1,69 @@
+{
+  "id": "probability-and-statistics",
+  "name": "Probability and Statistics",
+  "year": "second-year",
+  "icon": "calculator",
+  "lastUpdated": "2026-12-20",
+  "semester": 4,
+  "courseCode": "2300211A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Probability & Statistics is the mathematics subject of SY Semester IV in the 2023 pattern, and for AI&DS students it is arguably the most directly useful maths they study: every machine learning model, every dataset summary and every A/B test rests on distributions, expectation, correlation and regression. The subject moves from describing data — mean, median, variance, skewness — to modelling uncertainty with random variables and standard distributions like Binomial, Poisson and Normal, and ends with correlation, regression and curve fitting. Many students fear it because formulas look long, but the real challenge is choosing the right distribution or measure for a problem and carrying the calculation through without small slips. That is a trainable skill, and students who practise numericals regularly usually find it more predictable and scoring than expected.",
+    "howToStudy": "This subject is won by practising numericals, not reading theory. For each distribution, solve enough problems that you recognise its type from the first line of the question, because the biggest time loss in the exam is deciding which distribution or measure applies. Write formulas from memory at the start of every session until recall is automatic, and keep a list of standard distribution properties you keep forgetting. Show every step neatly: method marks are real, and clear layout helps you catch your own calculation slips. When you make a mistake, note whether it was wrong distribution, formula error, or careless calculation — each needs a different fix. Revise with mixed problems from different units together, as the paper presents them.",
+    "faqs": [
+      {
+        "question": "I am weak in earlier mathematics. Can I still manage this subject?",
+        "answer": "Yes, if you repair the basics you actually need — algebra, basic integration for continuous distributions, and careful calculation — and practise regularly. It rewards method practice more than brilliance."
+      },
+      {
+        "question": "Why do AI&DS students need probability and statistics?",
+        "answer": "Probability is the language of machine learning, and statistics is how you describe and question data before modelling it. Both reappear inside data science tools, even when hidden by libraries."
+      },
+      {
+        "question": "How should I revise before the exam?",
+        "answer": "Solve mixed numericals under time limits, review your formula list daily, and redo problems you previously got wrong. Avoid starting new topic types at the last minute."
+      }
+    ]
+  },
+  "units": [
+    {
+      "unitNumber": 1,
+      "title": "Unit I — Descriptive Measures",
+      "focus": "mean, median, mode, variance, standard deviation, coefficient of variation, moments, skewness and kurtosis.",
+      "resources": []
+    },
+    {
+      "unitNumber": 2,
+      "title": "Unit II — Random Variable & Distribution Functions",
+      "focus": "discrete and continuous random variables, PMF, PDF and CDF.",
+      "resources": []
+    },
+    {
+      "unitNumber": 3,
+      "title": "Unit III — Probability Distributions",
+      "focus": "mathematical expectation, moment generating function, Geometric, Binomial, Poisson, Uniform and Normal distributions.",
+      "resources": []
+    },
+    {
+      "unitNumber": 4,
+      "title": "Unit IV — Bivariate Distribution Functions",
+      "focus": "joint and marginal PMF/PDF, and conditional probability functions.",
+      "resources": []
+    },
+    {
+      "unitNumber": 5,
+      "title": "Unit V — Correlation and Regression",
+      "focus": "covariance, Karl Pearson and Spearman rank correlation, lines of regression, and fitting straight line, parabola and exponential curves.",
+      "resources": []
+    }
+  ],
+  "bonus": [
+    {
+      "label": "Legacy Maths 3 folder (pre-2023 pattern, contents unverified)",
+      "type": "folder",
+      "url": "https://drive.google.com/drive/folders/1T5P0fC5T6om3dO7IFt2H6vuXP6ffkd09?usp=sharing",
+      "lastUpdated": "2026-06-30"
+    }
+  ]
+}

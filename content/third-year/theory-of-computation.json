@@ -3,33 +3,60 @@
   "name": "Theory of Computation",
   "year": "third-year",
   "icon": "binary",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Formal Language Theory and Finite Automata",
+      "resources": [],
+      "focus": "symbols, strings and languages; DFA, NFA and epsilon-NFA with inter-conversion; Moore and Mealy machines."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Regular Expressions",
+      "resources": [],
+      "focus": "operators and algebraic laws, conversions between regex and automata using Arden's theorem, pumping lemma and closure properties."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Context Free Grammar (CFG) and Context Free Language (CFL)",
+      "resources": [],
+      "focus": "derivations and parse trees, ambiguity, simplification of grammars, Chomsky and Greibach normal forms."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Pushdown Automata",
+      "resources": [],
+      "focus": "formal definition, acceptance by final state and empty stack, deterministic versus non-deterministic PDA, equivalence with CFG."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Turing Machines",
+      "resources": [],
+      "focus": "formal definition, universal and multi-tape machines, the halting problem, and complexity classes P, NP and NP-hard."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 6,
+  "courseCode": "2301312",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Theory of Computation asks the deepest question in computer science: what can be computed at all, and what are the limits? The course builds a ladder of abstract machines — finite automata for simple patterns, regular expressions, context-free grammars for nested structure, pushdown automata with a stack, and finally Turing machines, the model that defines computability itself. Along the way you meet pumping lemmas for proving a language is beyond a machine's power, and complexity classes P and NP that frame the biggest open problem in the field. Students find it abstract at first because there is no code, only constructions and proofs. But this theory is quietly practical: compilers, parsers, regex engines and protocol design all run on these ideas, and interviews at product companies still probe the reasoning it builds.",
+    "howToStudy": "This is a construction subject: learn by building machines, not by reading about them. For every language you meet, draw the DFA, then convert it to an NFA and a regular expression to feel how the models relate. Keep a personal library of standard constructions — strings ending with a pattern, containing a substring, even counts — because exam languages are variations of these. Pumping lemma proofs follow a fixed script; practise writing the full proof structure until only the language-specific step changes. Grammar questions reward neat derivation trees, so draw them carefully and label each step. For Turing machines, design transition tables for simple tasks like accepting aⁿbⁿ and simulate them on short strings by hand. Short daily problem practice beats weekend marathons here; the skill is pattern recognition, and it builds with repetition.",
+    "faqs": [
+      {
+        "question": "Why learn automata when I will never build one at work?",
+        "answer": "You use their descendants daily — regex, parsers, compilers, state machines in protocols and UI logic. The subject also trains precise reasoning that transfers everywhere."
+      },
+      {
+        "question": "What is the hardest part for most students?",
+        "answer": "Proofs, especially pumping lemma and conversions. Both become routine with a fixed template and enough worked examples."
+      },
+      {
+        "question": "How is it linked to Discrete Structures?",
+        "answer": "That subject gave you sets, relations and graph thinking; this one applies formal reasoning to languages and machines. The proof style carries over directly."
+      }
+    ]
+  }
 }

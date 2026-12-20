@@ -12,7 +12,7 @@ const CONTENT_DIR = path.join(process.cwd(), "content");
 // Schema for content/index.json
 const indexItemSchema = {
   type: "object",
-  required: ["id", "name", "icon", "unitCount", "lastUpdated"],
+  required: ["id", "name", "icon", "unitCount", "lastUpdated", "semester", "courseCode", "indexable"],
   additionalProperties: false,
   properties: {
     id: { type: "string", minLength: 1 },
@@ -20,6 +20,9 @@ const indexItemSchema = {
     icon: { type: "string", minLength: 1 },
     unitCount: { type: "integer", minimum: 0 },
     lastUpdated: { type: "string", pattern: "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    semester: { type: ["integer", "null"], minimum: 1, maximum: 8 },
+    courseCode: { type: ["string", "null"] },
+    indexable: { type: "boolean" },
   },
 };
 

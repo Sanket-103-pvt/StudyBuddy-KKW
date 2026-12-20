@@ -3,33 +3,60 @@
   "name": "Microcontrollers and Embedded Systems",
   "year": "third-year",
   "icon": "cpu",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Introduction to Microcontroller",
+      "resources": [],
+      "focus": "microprocessor versus microcontroller, 8051 features and block diagram, program status word, register banks and SFRs."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — 8051 Assembly Language Programming and I/O",
+      "resources": [],
+      "focus": "addressing modes, instruction set, jump/loop/call and arithmetic/logic instructions, I/O port programming."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — 8051 Programming in C",
+      "resources": [],
+      "focus": "data types and time delay in 8051 C, I/O programming, logic operations and data conversion programs."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — 8051 memory, interrupts and timers/counters",
+      "resources": [],
+      "focus": "memory organisation and interfacing, CPU timings, interrupt structure, timer modes and their programming."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Embedded Systems",
+      "resources": [],
+      "focus": "characteristics and challenges, processors, application domains, real-time systems and hardware units."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 6,
+  "courseCode": "2301317",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Microcontrollers and Embedded Systems takes you from software that runs on a computer to software that runs inside a device. The course centres on the classic 8051 microcontroller: its architecture, registers and ports, assembly language programming, programming it in C, and its memory, interrupts and timers. The final unit widens the lens to embedded systems as a whole — their characteristics, challenges, processors, real-time behaviour and application domains. For AI&DS students this may look like an electronics detour, but edge AI, IoT devices and sensor systems all run on exactly this kind of hardware, and understanding memory limits, interrupts and timing explains constraints that pure software subjects never mention. It also builds directly on Digital Electronics, so gates and flip-flops turn into a programmable chip you control instruction by instruction.",
+    "howToStudy": "Keep the 8051 block diagram and register map in front of you while studying; almost every topic refers back to them. Assembly programming is learned by writing small programs — move data, add numbers, toggle a port pin, create a delay — and tracing register values instruction by instruction. Learn addressing modes with one example each, since confusing them is the commonest source of errors. When you reach C programming, rewrite your assembly programs in C and compare; that contrast shows exactly what the compiler does for you. Timers and interrupts need timing calculations, so practise delay and baud-style numericals with the formulas written out fully. For the embedded systems unit, collect real examples — washing machine, vehicle ECU, medical monitor — and map each concept to one, which makes long answers concrete instead of memorised.",
+    "faqs": [
+      {
+        "question": "Do I need to memorise the whole 8051 instruction set?",
+        "answer": "No — know the categories, addressing modes and commonly used instructions well enough to write and trace small programs. Reference-style recall of every opcode is not the goal."
+      },
+      {
+        "question": "Assembly or C — which matters more here?",
+        "answer": "Both are in the syllabus. Assembly teaches how the hardware thinks; C is how most embedded work is actually written. The comparison itself is examinable."
+      },
+      {
+        "question": "How does this help an AI&DS student?",
+        "answer": "Edge devices, IoT sensors and embedded AI run on microcontrollers. Knowing their limits makes you realistic about deploying models outside a laptop."
+      }
+    ]
+  }
 }

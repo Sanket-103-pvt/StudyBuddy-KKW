@@ -1,13 +1,13 @@
 {
   "id": "computational-thinking-and-problem-solving-ct-ps",
-  "name": "Computational Thinking & Problem Solving",
+  "name": "Computational Thinking and Problem Solving",
   "year": "first-year",
   "icon": "binary",
   "lastUpdated": "2026-06-30",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Introduction to Computational Thinking",
       "resources": [
         {
           "label": "Notes",
@@ -15,11 +15,12 @@
           "url": "https://drive.google.com/drive/folders/1cMHvjFfeM4qjgPYC-vWdO4Zx0furs9y6",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "information vs data, data types, and binary/hexadecimal/octal number systems with conversions."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Problem Solving & Programming Paradigms",
       "resources": [
         {
           "label": "Notes",
@@ -27,11 +28,12 @@
           "url": "https://drive.google.com/drive/folders/1cep_XaC1SbUHnKTGz4njltMEKqa5daKZ",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "problem definition, logical reasoning, decomposition, and procedural/object-oriented/functional/logic paradigms."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Factoring Methods",
       "resources": [
         {
           "label": "Notes",
@@ -39,11 +41,12 @@
           "url": "https://drive.google.com/file/d/1PsVFKeiCao1nL4jbuImQbxfzgj_-wfIP/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "square root, smallest divisor, generating primes, pseudo-random numbers, large powers, and Fibonacci numbers."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Searching & Sorting",
       "resources": [
         {
           "label": "Notes",
@@ -51,11 +54,12 @@
           "url": "https://drive.google.com/drive/folders/1NxNm7N2ARJdFpwF1PBiPNQXbuj1CG6oD",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "linear and binary search, and insertion, exchange, and selection sorting."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Text Processing and Pattern Matching",
       "resources": [
         {
           "label": "Notes",
@@ -63,7 +67,8 @@
           "url": "https://drive.google.com/file/d/1PkoNrl-_XAtqLOF4K0x6PvBQPBQyUYEc/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "length adjustment, justification, keyword search, and linear/sub-linear pattern search."
     }
   ],
   "bonus": [
@@ -73,5 +78,27 @@
       "url": "https://drive.google.com/drive/folders/1nABElFX_-Z9Vkp76FLuU1XagG_5xECTl",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 2,
+  "courseCode": "2300118A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Computational Thinking & Problem Solving is less about a particular language and more about how to approach problems so a computer — or a careful human — can solve them. You learn to break a big problem into smaller parts, spot patterns, ignore irrelevant detail through abstraction, and write step-by-step procedures that always finish with the right result. These habits sound simple, yet they are exactly what separates students who stare at a blank editor from students who calmly plan before coding. The subject also introduces how information becomes data in number systems, classic factoring-style problems, searching and sorting, and text pattern matching — a direct foundation for data structures and algorithms later. Treated seriously, it changes how you tackle every technical subject that follows, not just programming ones.",
+    "howToStudy": "Practise away from the computer first: given a problem, write the steps in plain language, test them on a small example by hand, and only then think about code. That order prevents the common trap of typing first and reasoning later. When you see a new problem, ask three questions — what is given, what exactly must be produced, and what smaller problems hide inside it. Trace searching and sorting methods by hand on small lists until you can predict each pass without running code. For factoring methods, work the arithmetic slowly with small numbers first; the method matters more than the size of the input. Everyday examples help too — planning a route or organising a timetable is decomposition and abstraction in disguise.",
+    "faqs": [
+      {
+        "question": "Is this subject just theory with no coding?",
+        "answer": "The thinking comes first, but it is meant to be applied. Students who connect each concept to small programs or real tasks remember it far better than those who only memorise definitions."
+      },
+      {
+        "question": "How does this help in later semesters?",
+        "answer": "Data structures, algorithms, and even project design all assume you can decompose problems and reason about steps. This subject is where that foundation is laid."
+      },
+      {
+        "question": "What is the best revision method here?",
+        "answer": "Take problems you have not seen, plan solutions on paper under time limits, and check them with small examples. Fresh problems test thinking; rereading old solutions mostly tests memory."
+      }
+    ]
+  }
 }

@@ -16,8 +16,8 @@ export default function Page() {
       <main className="flex-grow max-w-container-max w-full mx-auto px-margin-mobile md:px-margin-desktop py-12">
         <div className="max-w-3xl mx-auto font-inter text-body-md text-text-secondary-light dark:text-text-secondary-dark space-y-4 leading-relaxed">
           <h1 className="font-tight font-semibold text-4xl md:text-5xl text-on-surface dark:text-text-primary-dark">Privacy Policy</h1>
-          <p className="text-sm">Last updated: 11 November 2026</p>
-          <p>Study Buddy KKW is a free student project run by Sanket Chaudhari. This page says what we store and why. We do not sell data and we do not run advertising trackers.</p>
+          <p className="text-sm">Last updated: 20 December 2026</p>
+          <p>Study Buddy KKW is a free student project run by Sanket Chaudhari. This page says what we store and why. We do not sell data. Advertising cookies are set only if you allow ads — see the Ads section below.</p>
 
           <h2 className={H2}>If you only browse</h2>
           <p>You do not need an account. Your bookmarks, recently viewed subjects, study progress, study time and exam dates are saved in your own browser (localStorage) and never sent to us. Clearing your browser data deletes them.</p>

@@ -1,5 +1,12 @@
 # Quiz feature was removed in 2.0. Keep old indexed URLs alive by sending them to the subject page.
 /:year/:subject/quiz /:year/:subject 301
-# Third and fourth year are hidden for now (no content yet). Bring them back by restoring docs/hidden-*-year-index.json into content/index.json.
+# 2023-pattern structure fix (Dec 2026): moved/renamed subjects.
+/second-year/dsa /third-year/data-structures-and-algorithm-design 301
+/third-year/data-structures-and-algorithm /third-year/data-structures-and-algorithm-design 301
+/second-year/advanced-data-structure /third-year/data-structures-and-algorithm-design 301
+/second-year/data-structure /second-year/data-structures 301
+/second-year/discrete-math /second-year/discrete-structures 301
+/second-year/em3 /second-year/probability-and-statistics 301
+/second-year/maths-3 /second-year/probability-and-statistics 301
+# Fourth year is hidden until its 2023-pattern placement and content are verified.
 /fourth-year / 302
-/third-year / 302
