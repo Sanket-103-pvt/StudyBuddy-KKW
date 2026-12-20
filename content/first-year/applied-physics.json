@@ -1,13 +1,13 @@
 {
   "id": "applied-physics",
-  "name": "Applied Physics",
+  "name": "Applied Physics (A)",
   "year": "first-year",
   "icon": "atom",
   "lastUpdated": "2026-06-30",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Electromagnetism & Electromagnetic Waves",
       "resources": [
         {
           "label": "Notes",
@@ -15,11 +15,12 @@
           "url": "https://drive.google.com/file/d/1NB2jWOd8vH91JIDrLW7_8aktLSOjYoVM/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "magnetic circuits, Faraday's laws, inductance, and Maxwell's wave equations."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Semiconductors, Superconductivity, Nano-Material",
       "resources": [
         {
           "label": "Notes",
@@ -39,11 +40,12 @@
           "url": "https://drive.google.com/file/d/1OKrr0e-wrjlaSAxdTJxoERDhN26CLyVU/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "Fermi level, Hall effect, superconductors, and quantum confinement."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Wave Optics",
       "resources": [
         {
           "label": "Notes",
@@ -51,11 +53,12 @@
           "url": "https://drive.google.com/file/d/1NKjVrZc-GQz2Be7FahrNt1ZfElJEYfOU/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "polarisation, diffraction, interference, lasers, and optical fibre."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Quantum Mechanics & Quantum Computing",
       "resources": [
         {
           "label": "Notes",
@@ -63,11 +66,12 @@
           "url": "https://drive.google.com/file/d/1Nc-DGXQkIxbkA_cnns0Gztg9pnBOzjpr/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "wave function, Schrödinger's equation, superposition, entanglement, and qubits."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Energy and Environment",
       "resources": [
         {
           "label": "Notes",
@@ -81,8 +85,31 @@
           "url": "https://drive.google.com/file/d/1NgFc6S9V6moDtJ6eDgCxEeRXJV-9q32Z/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "solar cells, wind power, and energy conservation."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 2,
+  "courseCode": "2300103A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Applied Physics (A) connects first-year students in Computer, IT, E&TC, and AI&DS branches to the physics underneath their field. Electromagnetism explains how signals travel and how devices interact with fields; semiconductors explain the material inside every chip; wave optics explains interference and diffraction that matter in sensors and communication; quantum mechanics introduces the rules that modern computing is beginning to exploit; and energy and environment tie physics to the sustainability questions engineers now face daily. The subject mixes concepts, derivations, and numericals, which is exactly why it can feel uneven — a student strong in theory may still lose marks on calculations. These resources are arranged unit-wise so you can strengthen whichever side needs work.",
+    "howToStudy": "Separate every topic into concept, derivation, and numerical, and practise all three rather than only reading. For derivations, write the starting principle in words before the mathematics; knowing why each step follows makes the sequence reproducible in the exam hall. Keep a running list of constants and standard values so numericals become substitution practice instead of memory tests. Diagrams matter in optics and electromagnetism — draw ray paths and field directions carefully, because a wrong diagram usually means a wrong formula choice. For quantum topics, focus on what each idea means physically before worrying about formalism. Short daily numerical practice beats one long session, since speed and accuracy build through repetition.",
+    "faqs": [
+      {
+        "question": "I understand the theory but lose marks in numericals. What should change?",
+        "answer": "Most numerical errors are unit or substitution errors. Write the formula, list given values with units, convert to SI, and only then calculate. Practise that routine until it is automatic."
+      },
+      {
+        "question": "How much derivation practice is enough?",
+        "answer": "Enough that you can reproduce each derivation from its starting principle without peeking. If you need the book midway, that derivation is not yet learned."
+      },
+      {
+        "question": "Is quantum computing part of the exam or just awareness?",
+        "answer": "It is part of the syllabus unit, so treat the basics seriously: what a qubit is, how it differs from a bit, and why superposition matters."
+      }
+    ]
+  }
 }

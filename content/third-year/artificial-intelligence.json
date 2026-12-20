@@ -3,33 +3,60 @@
   "name": "Artificial Intelligence",
   "year": "third-year",
   "icon": "brain",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Introduction of Artificial Intelligence",
+      "resources": [],
+      "focus": "foundations and history of AI, intelligent agents, environments, and the problem-solving approach to AI problems."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Problem Solving using Search Techniques",
+      "resources": [],
+      "focus": "uninformed search (BFS, DFS), heuristic search (greedy best-first, A*), and local search such as hill climbing and simulated annealing."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Adversarial search",
+      "resources": [],
+      "focus": "game playing, optimal decisions, alpha-beta pruning, and constraint satisfaction problems with backtracking."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Logical Reasoning",
+      "resources": [],
+      "focus": "knowledge-based agents, propositional and first-order logic, forward and backward chaining, resolution."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Knowledge Representation and Planning",
+      "resources": [],
+      "focus": "ontological engineering, categories and events, and classical planning with state-space search."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 5,
+  "courseCode": "2311302",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Artificial Intelligence in TY is not about training neural networks — that comes elsewhere in the branch. This course is the classical core of AI: how an intelligent agent perceives its environment and chooses actions, how problems are solved by searching through possibilities, how games are played against an opponent, and how knowledge is represented and reasoned with logically. Students expecting only machine learning are often surprised by how much of the subject is algorithms and logic, but that is exactly its value: search, constraint satisfaction and planning are the machinery underneath modern AI systems, from route planning to game engines to scheduling tools. The companion lab turns these ideas into code, so theory here is never purely abstract. If you can trace a search algorithm on paper and explain why it picks one path over another, you understand this subject.",
+    "howToStudy": "Learn every algorithm by tracing it on a small example with your own hand: draw the search tree for BFS, DFS and A* on the same graph and watch how the order of expansion changes. For A*, always write the f = g + h value at each node — most mistakes come from skipping that bookkeeping. Games and alpha-beta pruning need practice trees where you mark which branches get cut and why. In the logic unit, translate English sentences into propositional and first-order logic daily; fluency there is a language skill, not a formula skill. Constraint satisfaction clicks once you solve one Sudoku-style problem by hand using constraint propagation. Revise by comparing algorithms in a table — completeness, optimality, time and space — because comparison questions are where this subject tests understanding.",
+    "faqs": [
+      {
+        "question": "Is this subject the same as machine learning?",
+        "answer": "No. This course covers search, games, logic and planning. Learning from data is handled by subjects like Data Science and Big Data; the two complement each other."
+      },
+      {
+        "question": "Do I need strong programming for the theory paper?",
+        "answer": "You need algorithmic thinking more than code. Being able to trace pseudocode and small trees on paper matters most, and the lab builds the coding side separately."
+      },
+      {
+        "question": "Which unit should I start revision with?",
+        "answer": "Unit II, search techniques. It is the backbone of the course, and adversarial search and planning both reuse its ideas."
+      }
+    ]
+  }
 }

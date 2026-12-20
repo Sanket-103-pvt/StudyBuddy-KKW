@@ -24,7 +24,7 @@ export default function AboutPage() {
               Our Impact
             </h2>
             <p>
-              What started as a simple resource directory has now grown to serve over <strong>400+ students per year</strong>. It has become a trusted companion during exam preparations, helping students find exactly what they need in under 30 seconds.
+              What started as a simple resource directory has grown through campus QR posters, which have brought <strong>350+ visits</strong> from KKW students. It has become a trusted companion during exam preparations, helping students find exactly what they need in under 30 seconds.
             </p>
 
             <h2 className="font-sora font-semibold text-headline-sm text-on-surface dark:text-text-primary-dark mt-8 mb-4">

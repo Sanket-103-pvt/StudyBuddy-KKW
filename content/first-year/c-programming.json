@@ -1,13 +1,13 @@
 {
   "id": "c-programming",
-  "name": "C Programming",
+  "name": "Programming in C",
   "year": "first-year",
   "icon": "code",
   "lastUpdated": "2026-06-30",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Introduction to Programming Languages",
       "resources": [
         {
           "label": "Notes",
@@ -21,11 +21,12 @@
           "url": "https://drive.google.com/file/d/11E-R_3BNPE6btYCMTdPyiJtjwSEuWHax/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "computational thinking, algorithms, flowcharts, pseudocode, and types of program errors."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Fundamentals of 'C' Programming and Conditional Algorithmic Constructs",
       "resources": [
         {
           "label": "Notes",
@@ -33,11 +34,12 @@
           "url": "https://drive.google.com/drive/folders/1GhEkv493Nf-8dbFP3YyiCU88b_IYyCbV",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "data types, operators, expressions, and if-else/switch decisions."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Iterative Algorithmic Constructs and Arrays",
       "resources": [
         {
           "label": "Notes",
@@ -45,11 +47,12 @@
           "url": "https://drive.google.com/drive/folders/1GnQ97u-cqHWjK5u2BshIj5qCh7jnusRy",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "for/while/do-while loops, nested loops, and one- and multi-dimensional arrays."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Functions",
       "resources": [
         {
           "label": "Notes",
@@ -57,11 +60,12 @@
           "url": "https://drive.google.com/drive/folders/1Gwtqbu-3Y0f9vdNjW-1vDhEm4wgdBZKw",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "library and user-defined functions, arguments, function calls, and return values."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Structure",
       "resources": [
         {
           "label": "Notes",
@@ -69,7 +73,8 @@
           "url": "https://drive.google.com/drive/folders/1H1UNMPWD3utSYQ0X5A4FGXMdOUpKA0cA",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "defining structures, accessing members, structure initialization, and arrays of structures."
     }
   ],
   "bonus": [
@@ -79,5 +84,27 @@
       "url": "https://drive.google.com/drive/folders/1HmoU5VMPeOMFqj9X_Y_CtEqrnrA5HJ9P",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 1,
+  "courseCode": "2300108A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "C Programming is often a student's first serious encounter with telling a computer exactly what to do. The language is small, but it exposes ideas that stay with you for every language after it: variables and memory, decisions and loops, functions that organise work, arrays and strings, and structures that group related data together. Because C does not hide much, mistakes are visible — a wrong loop condition or an uninitialised variable produces behaviour you must debug yourself, and that debugging habit is one of the most valuable things the subject teaches. Students who only read programs struggle; students who type, run, break, and fix programs learn quickly. The resources here support that hands-on approach topic by topic.",
+    "howToStudy": "Type every example yourself and run it; copying by eye teaches almost nothing. After a program works, change one thing — a condition, a limit, an initial value — predict the result before running, and check your prediction. That small habit builds real understanding of control flow. For arrays and loops, trace values in a small table on paper, iteration by iteration, until the flow stops feeling abstract. Keep a personal list of errors you have made, such as missing semicolons, using assignment instead of comparison, or forgetting array bounds; reviewing your own error list before the exam is surprisingly effective. Finally, write small programs from scratch for each topic — reversing an array, counting vowels, finding the largest element — because exam questions reward students who have already written similar code.",
+    "faqs": [
+      {
+        "question": "I have never coded before college. Am I behind?",
+        "answer": "Not in any way that matters. The subject assumes beginners. What separates students is practice volume in the first weeks, not prior experience."
+      },
+      {
+        "question": "Why learn C when newer languages exist?",
+        "answer": "C keeps you close to how programs actually execute — variables, loops, functions, and structures with little hidden magic. That understanding makes later languages and data structures far easier to grasp."
+      },
+      {
+        "question": "How do I prepare for practicals and viva?",
+        "answer": "Be able to explain your own program line by line and predict output for changed inputs. Viva questions usually probe exactly that understanding."
+      }
+    ]
+  }
 }

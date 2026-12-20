@@ -1,13 +1,13 @@
 {
   "id": "math-1",
-  "name": "Math 1",
+  "name": "Linear Algebra and Differential Calculus (Math 1)",
   "year": "first-year",
   "icon": "calculator",
   "lastUpdated": "2026-06-30",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Matrices and Linear System of Equations",
       "resources": [
         {
           "label": "Notes",
@@ -21,11 +21,12 @@
           "url": "https://drive.google.com/file/d/12F94rKoGqTzJ6i2P0V7cYUp1xy9z3Bxt/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "rank of a matrix, linear dependence, and linear/orthogonal transformations."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Eigen Values and Eigen Vectors",
       "resources": [
         {
           "label": "handwritten",
@@ -33,11 +34,12 @@
           "url": "https://drive.google.com/file/d/12I32Fd45Zuz5TpA2OYepYiPyak7dP2Vb/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "diagonalization and reduction of quadratic forms to canonical forms."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Partial Differentiation",
       "resources": [
         {
           "label": "handwritten",
@@ -45,11 +47,12 @@
           "url": "https://drive.google.com/file/d/12PdbFskGlKapBwIs0aPXVNCWV_tfMqUs/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "Euler's theorem, composite and implicit functions, and total derivatives."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Application of Partial Differentiation",
       "resources": [
         {
           "label": "handwritten",
@@ -57,11 +60,12 @@
           "url": "https://drive.google.com/file/d/11uHx3N_Yz_BpBGSI37PEZZyzo3uTN7mG/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "Jacobians, errors and approximation, maxima/minima, and Lagrange's multipliers."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Introduction to Probability and Counting",
       "resources": [
         {
           "label": "handwritten",
@@ -69,8 +73,31 @@
           "url": "https://drive.google.com/file/d/11qS2qAmZApWSBTU6GRSBB6M34py1OnvQ/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "permutations, combinations, conditional probability, and Bayes' theorem."
     }
   ],
-  "bonus": []
+  "bonus": [],
+  "semester": 1,
+  "courseCode": "2300101A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Linear Algebra and Differential Calculus is usually the first subject that shows new engineering students how different college maths feels from school maths. Instead of solving one equation at a time, you work with whole systems: matrices that represent many equations together, eigenvalues that describe how a system stretches or rotates, and functions of several variables where changing one input affects the output in more than one direction. Probability at the end adds different thinking — counting possibilities and reasoning about uncertainty. Students rarely struggle because ideas are impossible; each unit needs its own method, and mixing methods under exam pressure costs marks. This page collects unit-wise notes so you can revise method by method instead of hunting through chats the night before.",
+    "howToStudy": "Treat every unit as a separate toolbox and label your practice accordingly. For matrices, write the row operations neatly and check the rank before you start solving; most errors happen in arithmetic, not concepts. In eigenvalues, memorise the sequence — characteristic equation, roots, then vectors — and practise it until the steps feel automatic. Partial differentiation rewards careful notation: always write which variable is being held constant, because that single habit prevents the commonest mistakes. For probability, draw the counting situation or list a small case before applying a formula. Revise by solving one full problem per topic from memory rather than rereading solved examples, since recognising a solution is very different from producing one.",
+    "faqs": [
+      {
+        "question": "I was good at school maths. Why does this feel harder?",
+        "answer": "Because the questions combine steps. A single problem may need a matrix method, careful algebra, and a final interpretation. Practising complete problems, not isolated formulas, closes that gap quickly."
+      },
+      {
+        "question": "Which unit should I revise first if time is short?",
+        "answer": "Start with the unit you understand least but can still follow in the notes, then move to your strongest unit for confidence. Leaving a whole unit untouched is riskier than imperfect revision of all five."
+      },
+      {
+        "question": "Do I need to memorise every formula?",
+        "answer": "You need the core formulas at your fingertips, but understanding when each applies matters more. Make a one-page formula sheet per unit and test yourself with it covered."
+      }
+    ]
+  }
 }

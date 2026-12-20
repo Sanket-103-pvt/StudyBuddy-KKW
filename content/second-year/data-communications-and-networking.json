@@ -1,0 +1,62 @@
+{
+  "id": "data-communications-and-networking",
+  "name": "Data Communications and Networking",
+  "year": "second-year",
+  "icon": "network",
+  "lastUpdated": "2026-12-20",
+  "semester": 4,
+  "courseCode": "2301216",
+  "pattern": "2023",
+  "indexable": true,
+  "units": [
+    {
+      "unitNumber": 1,
+      "title": "Unit I — Data Communications",
+      "resources": [],
+      "focus": "transmission modes, signals and modulation, bandwidth and latency, error detection, OSI/TCP-IP models, multiplexing and MAC."
+    },
+    {
+      "unitNumber": 2,
+      "title": "Unit II — Data Link Layer",
+      "resources": [],
+      "focus": "framing, flow control, stop-and-wait, Go-Back-N and sliding window protocols, ARQ, ARP and LLC."
+    },
+    {
+      "unitNumber": 3,
+      "title": "Unit III — Network Layer",
+      "resources": [],
+      "focus": "circuit/message/packet switching, IPv4 and IPv6, subnetting and CIDR, NAT, ICMP, and routing with RIP, OSPF and BGP."
+    },
+    {
+      "unitNumber": 4,
+      "title": "Unit IV — Transport Layer",
+      "resources": [],
+      "focus": "process-to-process delivery, socket programming, TCP and UDP, congestion control and quality of service."
+    },
+    {
+      "unitNumber": 5,
+      "title": "Unit V — Application Layer",
+      "resources": [],
+      "focus": "HTTP and web caching, DNS, email protocols, FTP, DHCP, SNMP, client-server architecture and APIs."
+    }
+  ],
+  "bonus": [],
+  "guide": {
+    "overview": "Data Communications and Networking explains how data actually travels — from signals and framing on a single link, through IP addressing and routing across networks, to TCP connections and the application protocols behind web, email and DNS. The course is organised layer by layer, and that structure is your friend: each unit answers one question about the journey of a packet. Students struggle when layers blur together, mixing what the data link layer guarantees with what TCP guarantees. Keep the layers separate and the subject becomes logical. For AI&DS students this is the plumbing under every API call, cloud deployment and distributed system they will touch; understanding latency, congestion and addressing turns mysterious production problems into diagnosable ones.",
+    "howToStudy": "Follow one packet through all five layers and keep returning to that journey; every protocol then has a place to sit. Subnetting is a numerical skill — practise it daily in short sets until splitting networks and finding masks is automatic. For protocols such as Go-Back-N and TCP, draw the timeline of frames, acknowledgements and retransmissions instead of memorising paragraphs. Compare neighbours constantly: TCP versus UDP, distance-vector versus link-state routing, circuit versus packet switching. If you have access to Wireshark or packet tracer from the lab, capture real traffic and identify the layers in it; seeing your own DNS and HTTP packets fixes the concepts permanently.",
+    "faqs": [
+      {
+        "question": "OSI or TCP/IP — which model should I learn?",
+        "answer": "Both are in Unit I. Use OSI for the layered vocabulary and TCP/IP for how real networks, and the rest of this course, are organised."
+      },
+      {
+        "question": "Is subnetting really that important?",
+        "answer": "Yes. It is the main numerical skill of Unit III and a common interview and lab topic. Short daily practice beats one long session."
+      },
+      {
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "TCP gives reliable, ordered delivery with connection setup and congestion control; UDP sends datagrams without those guarantees but with less overhead. Unit IV covers when each is chosen."
+      }
+    ]
+  }
+}

@@ -7,93 +7,33 @@
   "units": [
     {
       "unitNumber": 1,
-      "title": "Number Systems",
-      "resources": [
-        {
-          "label": "Unit 1 Number Systems & Codes Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "Binary Arithmetic PYQs",
-          "type": "question-bank",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Unit I — Logic Minimization Techniques",
+      "resources": [],
+      "focus": "signed binary representation, 1's/2's complement, SOP/POS forms, don't-care conditions, K-maps and Quine-McCluskey method."
     },
     {
       "unitNumber": 2,
-      "title": "Boolean Algebra",
-      "resources": [
-        {
-          "label": "Unit 2 Boolean Algebra & K-Maps Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "K-Map Simplification Practice",
-          "type": "question-bank",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Unit II — Introduction to Combinational Circuits",
+      "resources": [],
+      "focus": "BCD, Excess-3 and Gray codes, adders/subtractors, 4-bit binary adder, look-ahead carry, BCD adder."
     },
     {
       "unitNumber": 3,
-      "title": "Combinational Circuits",
-      "resources": [
-        {
-          "label": "Unit 3 MUX & DEMUX Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "Adder & Subtractor Reference",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Unit III — Combinational Logic Design",
+      "resources": [],
+      "focus": "multiplexers, demultiplexers, encoders, decoders, comparators, parity generator/checker, ROM/PLA/PAL."
     },
     {
       "unitNumber": 4,
-      "title": "Sequential Circuits",
-      "resources": [
-        {
-          "label": "Unit 4 Flip-Flops & Counters Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "State Machine PYQs",
-          "type": "question-bank",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Unit IV — Introduction to Sequential Circuits",
+      "resources": [],
+      "focus": "SR, JK, master-slave JK, T and D flip-flops, triggering, excitation tables, registers and shift registers."
     },
     {
       "unitNumber": 5,
-      "title": "Memory & PLDs",
-      "resources": [
-        {
-          "label": "Unit 5 ROM, RAM & PLA Notes",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        },
-        {
-          "label": "PLD Design Reference Guide",
-          "type": "file",
-          "url": "#",
-          "lastUpdated": "2026-07-15"
-        }
-      ]
+      "title": "Unit V — Sequential Logic Design",
+      "resources": [],
+      "focus": "synchronous/asynchronous counters, state diagrams, state reduction, sequence generator and detector."
     }
   ],
   "bonus": [
@@ -103,5 +43,27 @@
       "url": "https://drive.google.com/drive/folders/1cbCCkCzYZ2JsXpHo01C9i0UUIXuZK8p4?usp=sharing",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 3,
+  "courseCode": "2301206",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Digital Electronics & Logic Design explains how computers think at the lowest level: how simple switches become logic gates, and how gates combine into circuits that add numbers, store bits and follow a sequence of states. For CS and AI&DS students at KKW, it bridges the software you write and the hardware that runs it, and makes later subjects like computer organisation far easier. The early part feels friendly — truth tables and Boolean algebra are almost puzzles — then sequential circuits arrive, where output depends not only on the current input but on what happened before. That shift from combinational to sequential thinking is the heart of the subject, and it clicks fastest when you draw circuits and trace signals by hand.",
+    "howToStudy": "Draw everything. For combinational circuits, write the truth table first, simplify with a K-map, and only then draw the gate diagram — skipping the table is where most errors begin. For flip-flops and counters, make timing diagrams and trace the output clock cycle by clock cycle; sequential circuits make sense when you watch signals change over time. Practise Boolean simplification until it is quick, because it appears inside almost every bigger problem. When a circuit looks complex, split it into blocks and label what each block does before analysing the whole. In the lab, if output differs from your table, finding out why teaches more than a circuit that works first time.",
+    "faqs": [
+      {
+        "question": "Do I need strong physics for this subject?",
+        "answer": "No. This is mostly logic and diagrams, not device physics. Comfort with binary numbers and truth tables matters far more."
+      },
+      {
+        "question": "What is the difference between combinational and sequential circuits?",
+        "answer": "A combinational circuit's output depends only on present inputs. A sequential circuit also depends on its previous state, so it can store information."
+      },
+      {
+        "question": "Where is this used later?",
+        "answer": "Computer organisation, embedded systems and hardware design build directly on gates, flip-flops, counters and state machines."
+      }
+    ]
+  }
 }

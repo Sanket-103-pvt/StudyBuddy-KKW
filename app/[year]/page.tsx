@@ -12,7 +12,12 @@ interface SubjectIndexItem {
   icon: string;
   unitCount: number;
   lastUpdated: string;
+  semester?: number | null;
+  courseCode?: string | null;
+  indexable?: boolean;
 }
+
+const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 
 interface PageProps {
   params: {
@@ -49,7 +54,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const yearLabel = yearTitles[year] || `${formatYearTitle(year)} Subjects`;
   const subjects = (indexData as Record<string, SubjectIndexItem[]>)[year] || [];
   const first3 = subjects.slice(0, 3).map((s) => s.name).join(", ");
-  const title = `${yearLabel} | Study Buddy KKW`;
+  const title = `${yearLabel} (2023 Pattern) | Study Buddy KKW`;
   const description = `${subjects.length} subjects${first3 ? ` including ${first3}...` : ""}. Find notes, PYQs, and syllabus for KKW engineering students.`;
 
   return {
@@ -97,7 +102,7 @@ export default async function YearPage({ params }: PageProps) {
         {/* Page Header */}
         <div className="mb-10 max-w-2xl">
           <div className="text-body-sm font-semibold tracking-wider uppercase text-primary dark:text-primary-fixed-dim mb-2">
-            {formatYearTitle(year)} Curriculum
+            {formatYearTitle(year)} Curriculum · 2023 Pattern
           </div>
           <h1 className="font-sora font-bold text-headline-lg md:text-headline-xl text-on-surface dark:text-text-primary-dark mb-3">
             {title}
@@ -107,20 +112,33 @@ export default async function YearPage({ params }: PageProps) {
           </p>
         </div>
 
-        {/* Subjects Grid */}
+        {/* Subjects grouped by semester (2023 pattern) */}
         {subjects.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
-            {subjects.map((sub) => (
-              <SubjectCard
-                key={sub.id}
-                id={sub.id}
-                name={sub.name}
-                year={year}
-                iconName={sub.icon}
-                unitCount={sub.unitCount}
-                lastUpdated={sub.lastUpdated}
-              />
-            ))}
+          <div className="space-y-12">
+            {Array.from(new Set(subjects.map((sub) => sub.semester ?? 0)))
+              .sort((a, b) => (a === 0 ? 99 : a) - (b === 0 ? 99 : b))
+              .map((sem) => (
+                <section key={sem}>
+                  <h2 className="font-sora font-semibold text-headline-sm text-on-surface dark:text-text-primary-dark mb-5">
+                    {sem === 0 ? "More resources" : `Semester ${ROMAN[sem]}`}
+                  </h2>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                    {subjects
+                      .filter((sub) => (sub.semester ?? 0) === sem)
+                      .map((sub) => (
+                        <SubjectCard
+                          key={sub.id}
+                          id={sub.id}
+                          name={sub.name}
+                          year={year}
+                          iconName={sub.icon}
+                          unitCount={sub.unitCount}
+                          lastUpdated={sub.lastUpdated}
+                        />
+                      ))}
+                  </div>
+                </section>
+              ))}
           </div>
         ) : (
           <div className="bg-surface-container-lowest dark:bg-bg-dark rounded-xl p-12 text-center border border-border-light dark:border-border-dark">

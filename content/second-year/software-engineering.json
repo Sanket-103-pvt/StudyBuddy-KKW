@@ -3,32 +3,37 @@
   "name": "Software Engineering",
   "year": "second-year",
   "icon": "settings",
-  "lastUpdated": "2026-06-30",
+  "lastUpdated": "2026-12-20",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Introduction to Software Engineering and Software Process Models",
+      "resources": [],
+      "focus": "nature of software, generic process model, waterfall/incremental/evolutionary models, agile with Scrum and extreme programming."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Software Requirements Engineering and Analysis",
+      "resources": [],
+      "focus": "eliciting and validating requirements, stakeholders and viewpoints, use cases and the requirements model."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Estimation and Scheduling",
+      "resources": [],
+      "focus": "project planning, scope and feasibility, LOC/function-point estimation, empirical models and project scheduling."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Design Engineering",
+      "resources": [],
+      "focus": "design concepts such as abstraction, modularity and information hiding, architectural styles, and interface/component-level design."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Software Testing",
+      "resources": [],
+      "focus": "verification and validation, unit and integration testing, validation testing, and tools such as Selenium and JUnit."
     }
   ],
   "bonus": [
@@ -38,5 +43,27 @@
       "url": "https://drive.google.com/drive/folders/1D_I_yNIUiag5JcXNad7tNTJnf7_ci6H8",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 4,
+  "courseCode": "2301213",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Software Engineering is about building software as a team, on a schedule, for users whose requirements keep changing — everything a solo coding assignment does not teach you. The course moves from process models such as waterfall, incremental and agile, through requirements engineering and estimation, into design and finally testing. Students sometimes dismiss it as pure theory because there is little code, then discover the questions ask them to apply ideas: choose a process model for a given project, write use cases, estimate effort, or design test cases. For AI&DS students heading into internships and projects, this vocabulary is what professional teams actually use — sprints, stakeholders, architecture, verification and validation. Learn it as a set of decisions with trade-offs, not as definitions to reproduce.",
+    "howToStudy": "Anchor every concept to one running example — pick an app you know, such as a notes-sharing site, and ask how each unit applies to it. Which process model fits? Who are the stakeholders? What would you estimate, design and test? That single habit turns theory into answers. Learn comparisons as tables: waterfall versus agile, verification versus validation, unit versus integration testing, with one line on when each wins. Diagrams matter — process models, use-case diagrams and architecture sketches should be practised by hand. For estimation numericals, write the formula, the inputs and the units clearly; method marks are real in this subject.",
+    "faqs": [
+      {
+        "question": "Is there any coding in this subject?",
+        "answer": "Very little. Testing tools such as JUnit and Selenium appear in Unit V, but the focus is process, requirements, design and testing strategy."
+      },
+      {
+        "question": "Agile or waterfall — which should I recommend in answers?",
+        "answer": "It depends on the project. Stable, well-understood requirements suit waterfall; changing requirements and frequent feedback suit agile. State your reason, not just the name."
+      },
+      {
+        "question": "How do I prepare the theory efficiently?",
+        "answer": "Use comparisons and one running example. If you can explain each concept through the same project, you can answer applied questions, not only definitions.\n\n---"
+      }
+    ]
+  }
 }

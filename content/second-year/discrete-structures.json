@@ -1,42 +1,69 @@
 {
   "id": "discrete-structures",
-  "name": "Discrete Structure (Mathematics)",
+  "name": "Discrete Structures",
   "year": "second-year",
   "icon": "network",
-  "lastUpdated": "2026-06-30",
+  "lastUpdated": "2026-07-15",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
-      "resources": []
+      "title": "Unit I — Number Theory and Propositional Logic",
+      "resources": [],
+      "focus": "divisibility, modular arithmetic, GCD, hashing/cryptography applications, propositional equivalences, predicates, induction."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
-      "resources": []
+      "title": "Unit II — Relations and Functions",
+      "resources": [],
+      "focus": "equivalence relations, partial orderings, Hasse diagrams, lattices, Warshall's algorithm, pigeonhole principle, recurrence relations."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
-      "resources": []
+      "title": "Unit III — Graph Theory",
+      "resources": [],
+      "focus": "graph types and representation, isomorphism, planar graphs, Euler and Hamilton paths, Dijkstra's algorithm, maximum flow."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
-      "resources": []
+      "title": "Unit IV — Trees",
+      "resources": [],
+      "focus": "tree properties, prefix codes and Huffman coding, spanning trees, Kruskal's and Prim's algorithms."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
-      "resources": []
+      "title": "Unit V — Algebraic Structures and Coding Theory",
+      "resources": [],
+      "focus": "semigroups, monoids, groups, rings, integral domains, fields, and coding theory."
     }
   ],
   "bonus": [
     {
-      "label": "All Units Folder",
+      "label": "All Units Folder (Drive)",
       "type": "folder",
       "url": "https://drive.google.com/drive/folders/1lh0tM9zxM_q7nP-kWsDSqLe2huuuB6_Y?usp=drive_link",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 3,
+  "courseCode": "2301201",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Discrete Mathematics is the mathematics of things that can be counted, separated and reasoned about step by step — sets, logic, relations, graphs and counting. For AI&DS students it is quietly foundational: probability, machine learning, databases and algorithms all lean on ideas introduced here. CS students meet the same ideas again in theory of computation and compiler design. The honest difficulty is not calculation, it is proof. Many students can follow a solved example but freeze when asked to justify a statement themselves, because school mathematics rarely asked for that. The good news is that proof is a learnable skill with a small set of standard moves, and this subject rewards steady weekly practice far more than last-minute memorisation.",
+    "howToStudy": "Write proofs by hand, in full sentences, instead of only reading them. For each theorem, first understand the claim through a small concrete example, then study how the proof is structured: what is assumed, what is shown, and which definition does the heavy lifting. Practise the standard techniques — direct proof, contradiction, induction — until choosing one feels automatic. In counting problems, slow down and ask what exactly is being counted and whether order matters; most mistakes happen in that first decision, not the arithmetic. Keep definitions written in your own words, because half of every proof is applying a definition correctly. A few problems every week beats fifty in exam week.",
+    "faqs": [
+      {
+        "question": "Why does an AI&DS student need this subject?",
+        "answer": "Sets, logic, graphs and counting sit underneath probability, data structures, databases and machine learning. You will reuse these ideas even when the subject name changes."
+      },
+      {
+        "question": "I understand examples but cannot write proofs. What should I do?",
+        "answer": "Copy the structure of a solved proof with different values, then gradually remove that support. Writing what you assume and what you must show is usually the hardest part."
+      },
+      {
+        "question": "Is this subject scoring?",
+        "answer": "It can be, because answers are exact. Clear steps and correct definitions earn marks even if the final line has a small slip."
+      }
+    ]
+  }
 }

@@ -1,13 +1,13 @@
 {
   "id": "fundamental-of-electronics",
-  "name": "Fundamental of Electronics",
+  "name": "Fundamentals of Electronics Engineering",
   "year": "first-year",
   "icon": "cpu",
   "lastUpdated": "2026-06-30",
   "units": [
     {
       "unitNumber": 1,
-      "title": "Unit 1",
+      "title": "Semiconductor Diodes",
       "resources": [
         {
           "label": "Notes",
@@ -15,11 +15,12 @@
           "url": "https://drive.google.com/file/d/10LzpyEdoRP1dwrEYc76edbqJNOrdnfpm/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "PN junction and Zener diodes, rectifiers with filters, LED and photodiode."
     },
     {
       "unitNumber": 2,
-      "title": "Unit 2",
+      "title": "Transistors",
       "resources": [
         {
           "label": "Notes",
@@ -27,11 +28,12 @@
           "url": "https://drive.google.com/file/d/10M7j9XB6szFivn_r0ha8Bh7KXbBsuTXM/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "BJT configurations, biasing and CE amplifier, and enhancement MOSFET operation."
     },
     {
       "unitNumber": 3,
-      "title": "Unit 3",
+      "title": "Linear Integrated Circuits",
       "resources": [
         {
           "label": "Notes",
@@ -39,11 +41,12 @@
           "url": "https://drive.google.com/file/d/10SeYV_USpHvQRhaapYrlnGFymM9cqsco/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "op-amp parameters and applications like comparator, inverting/non-inverting amplifier, and summing amplifier."
     },
     {
       "unitNumber": 4,
-      "title": "Unit 4",
+      "title": "Digital Electronics",
       "resources": [
         {
           "label": "Notes",
@@ -51,11 +54,12 @@
           "url": "https://drive.google.com/file/d/10TtUQngr77Uli54YK80X3wOqcmukpv8I/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "number systems and conversions, logic gates, Boolean laws, adders, and flip-flops."
     },
     {
       "unitNumber": 5,
-      "title": "Unit 5",
+      "title": "Electronic Communication Systems",
       "resources": [
         {
           "label": "Notes",
@@ -63,7 +67,8 @@
           "url": "https://drive.google.com/file/d/10Y1K-Cubpq5-MXdhkR1653bQQ2P-0cEr/view?usp=drivesdk",
           "lastUpdated": "2026-06-30"
         }
-      ]
+      ],
+      "focus": "modulation, AM and FM, cellular concepts, and the GSM system."
     }
   ],
   "bonus": [
@@ -79,5 +84,27 @@
       "url": "https://drive.google.com/file/d/110KAwvp4asARu7fOa7O4hbfUcL59r-A4/view?usp=drivesdk",
       "lastUpdated": "2026-06-30"
     }
-  ]
+  ],
+  "semester": 2,
+  "courseCode": "2300107A",
+  "pattern": "2023",
+  "indexable": true,
+  "guide": {
+    "overview": "Fundamental of Electronics is where many students first meet the components behind every device they use. Diodes that let current flow one way, transistors that amplify or switch, and logic gates that make decisions — these building blocks combine into the circuits inside phones, chargers, and computers. The subject is practical in spirit: a component is understood when you know its symbol, its characteristic curve, and what happens when it is placed in a circuit. Students coming from a purely theoretical background sometimes treat it as formula memorisation, but the real skill is reading a circuit and predicting its behaviour. The notes and resources here follow the subject area-wise so you can move from individual devices to complete circuits step by step.",
+    "howToStudy": "For every device, learn four things together: symbol, terminals, characteristic curve, and one typical application. That bundle answers most short questions and anchors the longer ones. When solving circuit numericals, redraw the circuit, mark currents and voltages with directions, and write the governing equation before substituting values. Characteristic curves should be sketched from memory with axes labelled — the shape tells the story of how the device behaves. In digital topics, practise Boolean simplification and gate conversions by hand; speed here comes only from repetition. If your college lab covers the same devices, connect each experiment to the theory the same week, while the readings still mean something to you.",
+    "faqs": [
+      {
+        "question": "I have never studied electronics before. Can I catch up?",
+        "answer": "Yes — the subject starts from basic components. Focus first on diodes and transistors until their behaviour feels obvious, and the later topics will build naturally on them."
+      },
+      {
+        "question": "Are circuit diagrams really that important?",
+        "answer": "They are the language of the subject. A neat, labelled diagram shows the examiner your reasoning even if a final value slips, and it prevents mistakes while solving."
+      },
+      {
+        "question": "How do I remember transistor configurations?",
+        "answer": "Compare them in one table — input terminal, output terminal, gain behaviour, typical use. Differences remembered together are harder to confuse than facts learned separately."
+      }
+    ]
+  }
 }

@@ -2,145 +2,277 @@
   "first-year": [
     {
       "id": "math-1",
-      "name": "Math 1",
+      "name": "Linear Algebra and Differential Calculus (Math 1)",
       "icon": "calculator",
       "unitCount": 5,
-      "lastUpdated": "2026-06-30"
-    },
-    {
-      "id": "maths-2",
-      "name": "Maths 2",
-      "icon": "calculator",
-      "unitCount": 5,
-      "lastUpdated": "2026-06-30"
+      "lastUpdated": "2026-06-30",
+      "semester": 1,
+      "courseCode": "2300101A",
+      "indexable": true
     },
     {
       "id": "applied-chemistry",
       "name": "Applied Chemistry",
       "icon": "flask-conical",
       "unitCount": 5,
-      "lastUpdated": "2026-06-30"
-    },
-    {
-      "id": "applied-physics",
-      "name": "Applied Physics",
-      "icon": "atom",
-      "unitCount": 5,
-      "lastUpdated": "2026-06-30"
-    },
-    {
-      "id": "fundamental-of-electronics",
-      "name": "Fundamental of Electronics",
-      "icon": "cpu",
-      "unitCount": 5,
-      "lastUpdated": "2026-06-30"
+      "lastUpdated": "2026-06-30",
+      "semester": 1,
+      "courseCode": "2300104A",
+      "indexable": true
     },
     {
       "id": "fundamentals-of-electrical-engineering",
       "name": "Fundamentals of Electrical Engineering",
       "icon": "zap",
       "unitCount": 5,
-      "lastUpdated": "2026-06-30"
+      "lastUpdated": "2026-06-30",
+      "semester": 1,
+      "courseCode": "2300105A",
+      "indexable": true
+    },
+    {
+      "id": "c-programming",
+      "name": "Programming in C",
+      "icon": "code",
+      "unitCount": 5,
+      "lastUpdated": "2026-06-30",
+      "semester": 1,
+      "courseCode": "2300108A",
+      "indexable": true
+    },
+    {
+      "id": "maths-2",
+      "name": "Differential Equations and Integral Calculus (Maths 2)",
+      "icon": "calculator",
+      "unitCount": 5,
+      "lastUpdated": "2026-06-30",
+      "semester": 2,
+      "courseCode": "2300102A",
+      "indexable": true
+    },
+    {
+      "id": "applied-physics",
+      "name": "Applied Physics (A)",
+      "icon": "atom",
+      "unitCount": 5,
+      "lastUpdated": "2026-06-30",
+      "semester": 2,
+      "courseCode": "2300103A",
+      "indexable": true
+    },
+    {
+      "id": "fundamental-of-electronics",
+      "name": "Fundamentals of Electronics Engineering",
+      "icon": "cpu",
+      "unitCount": 5,
+      "lastUpdated": "2026-06-30",
+      "semester": 2,
+      "courseCode": "2300107A",
+      "indexable": true
     },
     {
       "id": "engineering-drawing",
       "name": "Engineering Drawing",
       "icon": "compass",
       "unitCount": 5,
-      "lastUpdated": "2026-06-30"
-    },
-    {
-      "id": "c-programming",
-      "name": "C Programming",
-      "icon": "code",
-      "unitCount": 5,
-      "lastUpdated": "2026-06-30"
+      "lastUpdated": "2026-06-30",
+      "semester": 2,
+      "courseCode": "2300110A",
+      "indexable": true
     },
     {
       "id": "computational-thinking-and-problem-solving-ct-ps",
-      "name": "Computational Thinking & Problem Solving",
+      "name": "Computational Thinking and Problem Solving",
       "icon": "binary",
       "unitCount": 5,
-      "lastUpdated": "2026-06-30"
+      "lastUpdated": "2026-06-30",
+      "semester": 2,
+      "courseCode": "2300118A",
+      "indexable": true
     },
     {
       "id": "other",
       "name": "PYQs & Others",
       "icon": "help-circle",
-      "unitCount": 0,
-      "lastUpdated": "2026-06-30"
+      "unitCount": 5,
+      "lastUpdated": "2026-06-30",
+      "semester": null,
+      "courseCode": null,
+      "indexable": false
     }
   ],
   "second-year": [
     {
-      "id": "dsa",
-      "name": "Data Structures & Algorithms",
-      "icon": "code",
-      "unitCount": 5,
-      "lastUpdated": "2026-07-15"
-    },
-    {
-      "id": "discrete-math",
-      "name": "Discrete Mathematics",
+      "id": "discrete-structures",
+      "name": "Discrete Structures",
       "icon": "network",
       "unitCount": 5,
-      "lastUpdated": "2026-07-15"
+      "lastUpdated": "2026-07-15",
+      "semester": 3,
+      "courseCode": "2301201",
+      "indexable": true
+    },
+    {
+      "id": "operating-systems",
+      "name": "Operating Systems",
+      "icon": "server",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 3,
+      "courseCode": "2301202",
+      "indexable": true
+    },
+    {
+      "id": "data-structures",
+      "name": "Data Structures",
+      "icon": "layers",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 3,
+      "courseCode": "2311203",
+      "indexable": true
     },
     {
       "id": "deld",
       "name": "Digital Electronics & Logic Design",
       "icon": "layers",
       "unitCount": 5,
-      "lastUpdated": "2026-07-15"
+      "lastUpdated": "2026-07-15",
+      "semester": 3,
+      "courseCode": "2301206",
+      "indexable": true
     },
     {
-      "id": "oop",
-      "name": "Object Oriented Programming",
-      "icon": "code",
-      "unitCount": 5,
-      "lastUpdated": "2026-07-15"
-    },
-    {
-      "id": "em3",
-      "name": "Engineering Mathematics III",
+      "id": "probability-and-statistics",
+      "name": "Probability and Statistics",
       "icon": "calculator",
       "unitCount": 5,
-      "lastUpdated": "2026-07-15"
-    },
-    {
-      "id": "operating-systems",
-      "name": "Operating System",
-      "icon": "server",
-      "unitCount": 0,
-      "lastUpdated": "2026-06-30"
+      "lastUpdated": "2026-12-20",
+      "semester": 4,
+      "courseCode": "2300211A",
+      "indexable": true
     },
     {
       "id": "dbms",
-      "name": "Database Management System [DBMS]",
+      "name": "Database Management System",
       "icon": "database",
-      "unitCount": 0,
-      "lastUpdated": "2026-06-30"
-    },
-    {
-      "id": "advanced-data-structure",
-      "name": "Advanced Data Structure",
-      "icon": "book-open",
-      "unitCount": 0,
-      "lastUpdated": "2026-06-30"
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 4,
+      "courseCode": "2311212",
+      "indexable": true
     },
     {
       "id": "software-engineering",
       "name": "Software Engineering",
       "icon": "settings",
-      "unitCount": 0,
-      "lastUpdated": "2026-06-30"
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 4,
+      "courseCode": "2301213",
+      "indexable": true
+    },
+    {
+      "id": "oop",
+      "name": "Object Oriented Programming Lab",
+      "icon": "code",
+      "unitCount": 5,
+      "lastUpdated": "2026-07-15",
+      "semester": 4,
+      "courseCode": "2311214",
+      "indexable": true
+    },
+    {
+      "id": "data-communications-and-networking",
+      "name": "Data Communications and Networking",
+      "icon": "network",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 4,
+      "courseCode": "2301216",
+      "indexable": true
     },
     {
       "id": "syllabus",
       "name": "Syllabus & Curriculum",
       "icon": "file-text",
       "unitCount": 1,
-      "lastUpdated": "2026-06-30"
+      "lastUpdated": "2026-06-30",
+      "semester": null,
+      "courseCode": null,
+      "indexable": false
+    }
+  ],
+  "third-year": [
+    {
+      "id": "data-structures-and-algorithm-design",
+      "name": "Data Structures and Algorithm Design",
+      "icon": "code",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 5,
+      "courseCode": "2301301",
+      "indexable": true
+    },
+    {
+      "id": "computer-organization-and-architecture",
+      "name": "Computer Organization and Architecture",
+      "icon": "server",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 5,
+      "courseCode": "2301309",
+      "indexable": true
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "icon": "brain",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 5,
+      "courseCode": "2311302",
+      "indexable": true
+    },
+    {
+      "id": "data-science-and-big-data",
+      "name": "Data Science and Big Data",
+      "icon": "database",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 5,
+      "courseCode": "2311303",
+      "indexable": true
+    },
+    {
+      "id": "theory-of-computation",
+      "name": "Theory of Computation",
+      "icon": "binary",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 6,
+      "courseCode": "2301312",
+      "indexable": true
+    },
+    {
+      "id": "microcontrollers-and-embedded-systems",
+      "name": "Microcontrollers and Embedded Systems",
+      "icon": "cpu",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 6,
+      "courseCode": "2301317",
+      "indexable": true
+    },
+    {
+      "id": "business-intelligence-and-analytics",
+      "name": "Business Intelligence and Analytics",
+      "icon": "bar-chart-2",
+      "unitCount": 5,
+      "lastUpdated": "2026-12-20",
+      "semester": 6,
+      "courseCode": "2311311",
+      "indexable": true
     }
   ]
 }
